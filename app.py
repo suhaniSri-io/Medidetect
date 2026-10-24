@@ -1269,6 +1269,21 @@ def history():
     )
 
 
+@app.route("/clear-history", methods=["POST"])
+def clear_history():
+    try:
+        if HISTORY_PATH.exists():
+            HISTORY_PATH.unlink()
+            flash("History cleared successfully.", "success")
+        else:
+            flash("No history to clear.", "info")
+    except OSError as exc:
+        logger.exception("Could not clear prediction history: %s", exc)
+        flash("Error clearing history.", "danger")
+
+    return redirect(url_for("history"))
+
+
 @app.route("/about")
 def about():
     return render_template("about.html")

@@ -1,146 +1,114 @@
 {% extends "base.html" %}
-{% block title %}Prediction History - MediDetect{% endblock %}
+{% block title %}Prediction History - AI MediDetect{% endblock %}
 {% block content %}
-
 <div class="container py-5">
-    <div class="row justify-content-center mb-4">
-        <div class="col-lg-10">
-            <!-- Header -->
-            <div class="text-center mb-4">
-                <h1 class="display-5 fw-bold mb-2">
-                    <span style="background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
-                        <i class="bi bi-clock-history"></i> Prediction History
-                    </span>
-                </h1>
-                <p class="lead text-muted">View your previous symptom analyses</p>
+    <div class="row justify-content-center">
+        <div class="col-lg-12">
+            <!-- Header with Clear Button -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h2 class="fw-bold mb-2">
+                        <i class="bi bi-clock-history"></i> Prediction Records
+                    </h2>
+                    <p class="text-muted mb-0">
+                        {% if predictions %}
+                        {{ predictions|length }} prediction record{{ "s" if predictions|length != 1 else "" }}
+                        {% else %}
+                        No prediction records yet
+                        {% endif %}
+                    </p>
+                </div>
+
+                {% if predictions %}
+                <form method="post" action="{{ url_for('clear_history') }}"
+                      onsubmit="return confirm('Are you sure? This will delete all prediction records.');">
+                    <button type="submit" class="btn btn-danger btn-lg">
+                        <i class="bi bi-trash"></i> Clear All History
+                    </button>
+                </form>
+                {% endif %}
             </div>
 
-            {% if predictions %}
-            <!-- History Stats -->
-            <div class="row g-3 mb-4">
-                <div class="col-md-6 col-lg-3">
-                    <div class="card border-0 shadow text-center p-4">
-                        <div style="font-size: 2rem; color: #0d6efd; margin-bottom: 1rem;">
-                            <i class="bi bi-graph-up"></i>
-                        </div>
-                        <h6 class="text-muted small mb-1">Total Predictions</h6>
-                        <p class="h5 fw-bold mb-0">{{ predictions|length }}</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="card border-0 shadow text-center p-4">
-                        <div style="font-size: 2rem; color: #198754; margin-bottom: 1rem;">
-                            <i class="bi bi-calendar3"></i>
-                        </div>
-                        <h6 class="text-muted small mb-1">Latest Check</h6>
-                        <p class="h6 fw-bold mb-0">
-                            {% if predictions %}
-                                {{ predictions[0].timestamp[:10] if predictions[0].timestamp }}
-                            {% else %}
-                                N/A
-                            {% endif %}
-                        </p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="card border-0 shadow text-center p-4">
-                        <div style="font-size: 2rem; color: #0dcaf0; margin-bottom: 1rem;">
-                            <i class="bi bi-bar-chart"></i>
-                        </div>
-                        <h6 class="text-muted small mb-1">Unique Conditions</h6>
-                        <p class="h5 fw-bold mb-0">
-                            {{ predictions|map(attribute='predicted_disease')|unique|list|length }}
-                        </p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="card border-0 shadow text-center p-4">
-                        <div style="font-size: 2rem; color: #ffc107; margin-bottom: 1rem;">
-                            <i class="bi bi-star"></i>
-                        </div>
-                        <h6 class="text-muted small mb-1">Avg Confidence</h6>
-                        <p class="h5 fw-bold mb-0">
-                            {% set total_conf = predictions|map(attribute='confidence')|map('float')|sum %}
-                            {% set avg_conf = ((total_conf / predictions|length) * 100)|round(1) %}
-                            {{ avg_conf }}%
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- History Table -->
-            <div class="card border-0 shadow overflow-hidden">
+            <!-- Predictions Table -->
+            {% if predictions and predictions|length > 0 %}
+            <div class="card border-0 shadow-lg overflow-hidden fade-in">
                 <div class="card-header" style="background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%); border: none; padding: 1.5rem;">
-                    <h5 class="text-white mb-0 d-flex align-items-center gap-2">
-                        <i class="bi bi-list-ul"></i>
-                        Prediction Records
+                    <h5 class="text-white mb-0">
+                        <i class="bi bi-table"></i> History Records
                     </h5>
                 </div>
 
                 <div class="table-responsive">
                     <table class="table table-hover mb-0">
-                        <thead>
+                        <thead style="background-color: #f8f9fa;">
                             <tr>
-                                <th style="width: 15%;">Date</th>
+                                <th style="width: 15%;">Date & Time</th>
                                 <th style="width: 25%;">Predicted Condition</th>
-                                <th style="width: 25%;">Symptoms</th>
+                                <th style="width: 35%;">Symptoms</th>
                                 <th style="width: 15%;">Confidence</th>
-                                <th style="width: 20%;">Action</th>
+                                <th style="width: 10%;">Action</th>
                             </tr>
                         </thead>
                         <tbody>
-                            {% for prediction in predictions %}
+                            {% for prediction in predictions|reverse %}
                             <tr>
-                                <!-- Date -->
+                                <!-- Date & Time -->
                                 <td>
                                     <small class="text-muted">
-                                        {{ prediction.timestamp[:10] if prediction.timestamp else 'N/A' }}
+                                        <i class="bi bi-calendar"></i>
+                                        {{ prediction.timestamp }}
                                     </small>
                                 </td>
 
                                 <!-- Predicted Disease -->
                                 <td>
                                     <div class="d-flex align-items-center gap-2">
-                                        <i class="bi bi-capsule text-danger"></i>
+                                        <i class="bi bi-capsule" style="color: #0d6efd; font-size: 1.2rem;"></i>
                                         <strong>{{ prediction.predicted_disease|title }}</strong>
                                     </div>
                                 </td>
 
-                                <!-- Symptoms - FIXED: Show ALL symptoms -->
+                                <!-- Symptoms -->
                                 <td>
-                                    <div class="d-flex flex-wrap gap-1">
-                                        {% set symptom_list = prediction.symptoms.split(',') if prediction.symptoms else [] %}
+                                    <div class="d-flex flex-wrap gap-2">
+                                        {% set symptom_list = prediction.symptoms.split(',') %}
                                         {% for symptom in symptom_list %}
-                                        <span class="badge bg-light text-dark small">
+                                        <span class="badge bg-light text-dark" style="font-size: 0.85rem;">
                                             {{ symptom.strip()|title }}
                                         </span>
                                         {% endfor %}
                                     </div>
                                 </td>
 
-                                <!-- Confidence - FIXED: Multiply by 100 for percentage -->
+                                <!-- Confidence -->
                                 <td>
+                                    {% set conf_str = prediction.confidence|string %}
+                                    {% if '%' in conf_str %}
+                                        {% set conf_value = conf_str.replace('%', '')|float %}
+                                    {% else %}
+                                        {% set conf_value = conf_str|float %}
+                                    {% endif %}
+
                                     <div class="d-flex align-items-center gap-2">
-                                        <div class="progress" style="width: 60px; height: 6px;">
-                                            <div 
-                                                class="progress-bar" 
-                                                style="width: {{ (prediction.confidence|float * 100) }}%; background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);"
+                                        <div class="progress" style="width: 80px; height: 6px;">
+                                            <div
+                                                class="progress-bar"
+                                                style="background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%); width: {{ conf_value }}%"
                                             ></div>
                                         </div>
-                                        <span class="badge bg-primary small">{{ (prediction.confidence|float * 100)|round(1) }}%</span>
+                                        <span class="badge bg-primary text-white" style="min-width: 50px;">
+                                            {{ conf_value|round(1) }}%
+                                        </span>
                                     </div>
                                 </td>
 
-                                <!-- Actions -->
+                                <!-- Action -->
                                 <td>
-                                    <div class="btn-group btn-group-sm" role="group">
-                                        <a href="{{ url_for('predict') }}" class="btn btn-outline-primary" title="New prediction">
-                                            <i class="bi bi-plus"></i>
-                                        </a>
-                                        <button class="btn btn-outline-secondary" onclick="copySymptoms('{{ prediction.symptoms }}')" title="Copy symptoms">
-                                            <i class="bi bi-copy"></i>
-                                        </button>
-                                    </div>
+                                    <button class="btn btn-sm btn-outline-secondary"
+                                            title="Copy to clipboard"
+                                            onclick="copyToClipboard('{{ prediction.predicted_disease|title }} - {{ prediction.symptoms }}')">
+                                        <i class="bi bi-clipboard"></i>
+                                    </button>
                                 </td>
                             </tr>
                             {% endfor %}
@@ -149,67 +117,105 @@
                 </div>
             </div>
 
-            <!-- Clear History Button -->
-            <div class="mt-4">
-                <form method="POST" action="{{ url_for('history') }}" style="display: inline;">
-                    <button type="submit" name="action" value="clear" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want to clear all history?');">
-                        <i class="bi bi-trash"></i> Clear History
-                    </button>
-                </form>
+            <!-- Stats Section -->
+            <div class="row g-3 mt-4">
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <h6 class="text-muted small mb-2">Total Predictions</h6>
+                            <h3 class="fw-bold" style="color: #0d6efd;">
+                                {{ predictions|length }}
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <h6 class="text-muted small mb-2">Average Confidence</h6>
+                            {% set confidence_totals = namespace(total=0) %}
+                            {% for prediction in predictions %}
+                                {% set conf_str = prediction.confidence|string %}
+                                {% if '%' in conf_str %}
+                                    {% set conf_value = conf_str.replace('%', '')|float %}
+                                {% else %}
+                                    {% set conf_value = conf_str|float %}
+                                {% endif %}
+                                {% set confidence_totals.total = confidence_totals.total + conf_value %}
+                            {% endfor %}
+                            <h3 class="fw-bold" style="color: #0dcaf0;">
+                                {{ (confidence_totals.total / predictions|length)|round(1) }}%
+                            </h3>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             {% else %}
-            <!-- Empty State -->
-            <div class="card border-0 shadow-sm p-5 text-center">
-                <div style="font-size: 3rem; color: #6c757d; margin-bottom: 1rem;">
-                    <i class="bi bi-inbox"></i>
-                </div>
-                <h4 class="fw-bold mb-2">No History Yet</h4>
-                <p class="text-muted mb-4">
-                    You haven't made any predictions yet. Start by analyzing your symptoms!
-                </p>
-                <a href="{{ url_for('predict') }}" class="btn btn-primary btn-lg">
-                    <i class="bi bi-activity"></i> Start Symptom Analysis
-                </a>
-            </div>
-            {% endif %}
-
-            <!-- Info Card -->
-            <div class="alert alert-info border-0 mt-5 d-flex align-items-start gap-3">
-                <i class="bi bi-info-circle-fill flex-shrink-0 mt-1"></i>
+            <!-- No Records -->
+            <div class="alert alert-light border-0 d-flex align-items-start gap-3">
+                <i class="bi bi-info-circle-fill flex-shrink-0 mt-1" style="font-size: 1.3rem; color: #0dcaf0;"></i>
                 <div>
-                    <h6 class="mb-2 fw-bold">About Your History</h6>
-                    <p class="mb-0 small">
-                        Your prediction history is stored locally in this session. 
-                        The data includes your symptoms, predicted conditions, and confidence scores. 
-                        This history helps you track patterns and make informed decisions about your health.
+                    <h6 class="mb-2 fw-bold">📋 No Records Yet</h6>
+                    <p class="mb-0 small text-muted">
+                        Your prediction history will appear here. Start by analyzing your symptoms using the symptom checker.
                     </p>
                 </div>
             </div>
-        </div>
-    </div>
+            {% endif %}
 
-    <!-- Navigation -->
-    <div class="row justify-content-center mt-5">
-        <div class="col-lg-10">
-            <div class="d-flex gap-2 flex-wrap">
-                <a href="{{ url_for('predict') }}" class="btn btn-primary">
-                    <i class="bi bi-activity"></i> New Prediction
-                </a>
-                <a href="{{ url_for('index') }}" class="btn btn-outline-secondary">
-                    <i class="bi bi-house"></i> Home
-                </a>
+            <!-- Navigation -->
+            <div class="row g-3 mt-4">
+                <div class="col-sm-6">
+                    <a href="{{ url_for('predict') }}" class="btn btn-primary btn-lg w-100">
+                        <i class="bi bi-stethoscope"></i> New Prediction
+                    </a>
+                </div>
+                <div class="col-sm-6">
+                    <a href="{{ url_for('index') }}" class="btn btn-outline-secondary btn-lg w-100">
+                        <i class="bi bi-house"></i> Home
+                    </a>
+                </div>
             </div>
         </div>
     </div>
 </div>
 
+<style>
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa !important;
+}
+
+.progress {
+    border-radius: 10px;
+    background-color: #e9ecef;
+}
+
+.progress-bar {
+    border-radius: 10px;
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+
 <script>
-function copySymptoms(symptoms) {
-    navigator.clipboard.writeText(symptoms).then(() => {
-        alert('Symptoms copied to clipboard!');
-    });
+function copyToClipboard(text) {
+    navigator.clipboard.writeText(text);
+    alert('Copied to clipboard!');
 }
 </script>
-
 {% endblock %}
