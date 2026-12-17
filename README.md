@@ -50,8 +50,8 @@
 ## Features
 
 - ✅ Symptom-based disease prediction
-- ✅ Machine learning (Random Forest)
-- ✅ 10 diseases, 20 symptoms
+- ✅ Machine learning
+- ✅ 7 diseases, 19 symptoms
 - ✅ Hospital finder (OpenStreetMap)
 - ✅ Prediction history
 - ✅ Responsive design
@@ -121,9 +121,7 @@ For **Common Cold**:
 - **Frontend:** HTML5, CSS3, Bootstrap 5, JavaScript
 - **Backend:** Python 3.12, Flask
 - **ML:** scikit-learn, Pandas, NumPy
-- **Maps:** OpenStreetMap, Leaflet.js
-- **Deployment:** Gunicorn, Render/Railway
-
+- **Maps:** OpenStreetMap
 ---
 
 ## Testing Checklist
