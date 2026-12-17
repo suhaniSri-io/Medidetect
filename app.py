@@ -3,7 +3,6 @@ AI MediDetect - Flask Application
 
 Educational symptom-pattern classification and healthcare-assistance project.
 
-Important:
 This application is an educational decision-support prototype.
 It is not a medical diagnosis or prescription service.
 For severe symptoms, chest pain, breathing difficulty, unconsciousness,
@@ -13,6 +12,7 @@ or suspected emergency, seek urgent medical care immediately.
 from datetime import datetime
 from math import atan2, cos, radians, sin, sqrt
 from pathlib import Path
+import json
 import logging
 import os
 import pickle
@@ -25,7 +25,7 @@ from flask import Flask, flash, redirect, render_template, request, url_for
 
 
 # -------------------------------------------------------------------
-# Paths and application configuration
+# Paths and configuration
 # -------------------------------------------------------------------
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -40,21 +40,20 @@ ENCODER_PATH_BACKUP = MODEL_DIR / "feature_encoder.pkl"
 
 DISEASES_PATH = DATA_DIR / "diseases.csv"
 HISTORY_PATH = DATA_DIR / "history.csv"
+HOSPITAL_CACHE_PATH = DATA_DIR / "hospital_cache.json"
 
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 
 OVERPASS_URLS = [
-    "https://overpass-api.de/api/interpreter",           # Primary
-    "https://overpass.kumi.systems/api/interpreter",     # Fallback 1
-    "https://z.overpass-api.de/api/interpreter",         # Fallback 2
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://z.overpass-api.de/api/interpreter",
 ]
 
 DEFAULT_RADIUS = 5000
 MIN_RADIUS = 500
 MAX_RADIUS = 50000
 
-# Nominatim requires a proper User-Agent with contact info
-# Format: Application Name/Version (Contact)
 USER_AGENT = (
     "AI-MediDetect/1.0 (Educational project - symptom checker with hospital finder)"
 )
@@ -73,29 +72,14 @@ app.secret_key = os.getenv(
 
 
 # -------------------------------------------------------------------
-# Symptom display labels
+# Symptom labels
 # -------------------------------------------------------------------
 
 SYMPTOMS_LIST = [
-    "fever",
-    "headache",
-    "cough",
-    "fatigue",
-    "nausea",
-    "vomiting",
-    "sore_throat",
-    "body_pain",
-    "chest_pain",
-    "shortness_of_breath",
-    "dizziness",
-    "joint_pain",
-    "runny_nose",
-    "chills",
-    "loss_of_appetite",
-    "muscle_pain",
-    "weakness",
-    "sneezing",
-    "wheezing",
+    "fever", "headache", "cough", "fatigue", "nausea", "vomiting",
+    "sore_throat", "body_pain", "chest_pain", "shortness_of_breath",
+    "dizziness", "joint_pain", "runny_nose", "chills", "loss_of_appetite",
+    "muscle_pain", "weakness", "sneezing", "wheezing",
 ]
 
 SYMPTOMS_DISPLAY = {
@@ -172,7 +156,7 @@ DEFAULT_DISEASE_HOSPITAL_MAP = {
 
 
 # -------------------------------------------------------------------
-# Model global variables
+# Model loading
 # -------------------------------------------------------------------
 
 model = None
@@ -183,26 +167,9 @@ diseases_info = {}
 loaded_model_path = None
 
 
-# -------------------------------------------------------------------
-# Model loading
-# -------------------------------------------------------------------
-
 def get_model_paths():
-    """
-    Select one matching model and encoder pair.
-
-    The improved pair is used only when BOTH improved files exist.
-    Otherwise, the backup pair is used only when BOTH backup files exist.
-    """
-    improved_pair_exists = (
-        MODEL_PATH_IMPROVED.exists()
-        and ENCODER_PATH_IMPROVED.exists()
-    )
-
-    backup_pair_exists = (
-        MODEL_PATH_BACKUP.exists()
-        and ENCODER_PATH_BACKUP.exists()
-    )
+    improved_pair_exists = MODEL_PATH_IMPROVED.exists() and ENCODER_PATH_IMPROVED.exists()
+    backup_pair_exists = MODEL_PATH_BACKUP.exists() and ENCODER_PATH_BACKUP.exists()
 
     if improved_pair_exists:
         return MODEL_PATH_IMPROVED, ENCODER_PATH_IMPROVED
@@ -211,24 +178,15 @@ def get_model_paths():
         return MODEL_PATH_BACKUP, ENCODER_PATH_BACKUP
 
     raise FileNotFoundError(
-        "No complete model pair was found. Expected either:\n"
-        f"1. {MODEL_PATH_IMPROVED.name} and "
-        f"{ENCODER_PATH_IMPROVED.name}\n"
-        "or\n"
-        f"2. {MODEL_PATH_BACKUP.name} and "
-        f"{ENCODER_PATH_BACKUP.name}"
+        "No complete model pair was found. Expected either "
+        f"{MODEL_PATH_IMPROVED.name} + {ENCODER_PATH_IMPROVED.name}, "
+        f"or {MODEL_PATH_BACKUP.name} + {ENCODER_PATH_BACKUP.name}."
     )
 
 
 def load_model_files():
-    """
-    Load trained model, label encoder, feature columns, and hospital metadata.
-    """
-    global model
-    global label_encoder
-    global symptom_columns
-    global diseases_hospital_map
-    global loaded_model_path
+    global model, label_encoder, symptom_columns
+    global diseases_hospital_map, loaded_model_path
 
     model_path, encoder_path = get_model_paths()
 
@@ -251,69 +209,50 @@ def load_model_files():
     loaded_symptom_columns = encoder_data.get("symptom_columns")
 
     if loaded_label_encoder is None:
-        raise ValueError(
-            "The encoder file does not contain 'label_encoder'."
-        )
+        raise ValueError("The encoder file does not contain 'label_encoder'.")
 
     if not loaded_symptom_columns:
-        raise ValueError(
-            "The encoder file does not contain 'symptom_columns'."
-        )
+        raise ValueError("The encoder file does not contain 'symptom_columns'.")
 
     loaded_symptom_columns = [
-        str(symptom).strip().lower()
-        for symptom in loaded_symptom_columns
+        str(symptom).strip().lower() for symptom in loaded_symptom_columns
     ]
 
     if len(set(loaded_symptom_columns)) != len(loaded_symptom_columns):
-        raise ValueError(
-            "Duplicate symptom columns were found in the encoder file."
-        )
+        raise ValueError("Duplicate symptom columns were found in the encoder file.")
 
-    model_feature_names = getattr(
-        loaded_model,
-        "feature_names_in_",
-        None,
-    )
+    model_feature_names = getattr(loaded_model, "feature_names_in_", None)
 
     if model_feature_names is not None:
         model_feature_names = [
-            str(feature).strip().lower()
-            for feature in model_feature_names
+            str(feature).strip().lower() for feature in model_feature_names
         ]
-
         if model_feature_names != loaded_symptom_columns:
             raise ValueError(
-                "Model feature order does not match the encoder symptom "
-                "columns. Retrain and save both files together."
+                "Model feature order does not match the encoder symptom columns. "
+                "Retrain and save both files together."
             )
 
     expected_feature_count = getattr(
-        loaded_model,
-        "n_features_in_",
-        len(loaded_symptom_columns),
+        loaded_model, "n_features_in_", len(loaded_symptom_columns)
     )
 
     if expected_feature_count != len(loaded_symptom_columns):
         raise ValueError(
-            "Model feature count does not match encoder symptom count. "
-            f"Model expects {expected_feature_count}, but encoder has "
-            f"{len(loaded_symptom_columns)}."
+            f"Model expects {expected_feature_count} features, "
+            f"but the encoder has {len(loaded_symptom_columns)}."
         )
 
     model = loaded_model
     label_encoder = loaded_label_encoder
     symptom_columns = loaded_symptom_columns
     diseases_hospital_map = encoder_data.get(
-        "disease_hospital_map",
-        DEFAULT_DISEASE_HOSPITAL_MAP,
+        "disease_hospital_map", DEFAULT_DISEASE_HOSPITAL_MAP
     )
     loaded_model_path = str(model_path)
 
-    logger.info("Model loaded successfully.")
-    logger.info("Model type: %s", type(model).__name__)
+    logger.info("Model loaded successfully: %s", type(model).__name__)
     logger.info("Feature count: %d", len(symptom_columns))
-    logger.info("Features: %s", symptom_columns)
 
 
 try:
@@ -323,25 +262,18 @@ except Exception as exc:
     label_encoder = None
     symptom_columns = []
     loaded_model_path = None
-
-    logger.exception(
-        "Model loading failed. Predictions will not be available: %s",
-        exc,
-    )
+    logger.error("Model loading failed. Predictions unavailable: %s", exc)
 
 
 # -------------------------------------------------------------------
-# Disease information and safe self-care information
+# Disease information and self-care guidance
 # -------------------------------------------------------------------
 
 def load_disease_information():
     global diseases_info
 
     if not DISEASES_PATH.exists():
-        logger.warning(
-            "Disease information CSV was not found: %s",
-            DISEASES_PATH,
-        )
+        logger.warning("Disease information CSV not found: %s", DISEASES_PATH)
         diseases_info = {}
         return
 
@@ -349,31 +281,16 @@ def load_disease_information():
         diseases_df = pd.read_csv(DISEASES_PATH)
 
         if "disease" not in diseases_df.columns:
-            raise ValueError(
-                "diseases.csv must contain a column named 'disease'."
-            )
+            raise ValueError("diseases.csv must contain a column named 'disease'.")
 
         diseases_df["disease"] = (
-            diseases_df["disease"]
-            .astype(str)
-            .str.strip()
-            .str.lower()
+            diseases_df["disease"].astype(str).str.strip().str.lower()
         )
-
-        diseases_info = diseases_df.set_index(
-            "disease"
-        ).to_dict("index")
-
-        logger.info(
-            "Loaded information for %d diseases.",
-            len(diseases_info),
-        )
+        diseases_info = diseases_df.set_index("disease").to_dict("index")
+        logger.info("Loaded information for %d diseases.", len(diseases_info))
 
     except Exception as exc:
-        logger.exception(
-            "Could not load disease information: %s",
-            exc,
-        )
+        logger.error("Could not load disease information: %s", exc)
         diseases_info = {}
 
 
@@ -381,8 +298,7 @@ load_disease_information()
 
 
 def get_disease_info(disease_name):
-    disease_key = str(disease_name).strip().lower()
-    return diseases_info.get(disease_key, {})
+    return diseases_info.get(str(disease_name).strip().lower(), {})
 
 
 MEDICINE_RULES = {
@@ -462,71 +378,52 @@ def get_health_advice(disease_name, disease_info=None):
     if disease_key in MEDICINE_RULES:
         return MEDICINE_RULES[disease_key]
 
+    def as_list(value):
+        if isinstance(value, list):
+            return value
+        return [item.strip() for item in str(value).split("|") if item.strip()]
+
     medicines = (
         disease_info.get("medicines")
         or disease_info.get("medicine")
-        or disease_info.get("medication")
         or "Consult a qualified healthcare professional for treatment advice."
     )
-
     precautions = (
         disease_info.get("precautions")
-        or disease_info.get("precaution")
         or "Rest, stay hydrated, and monitor your symptoms."
     )
-
     red_flags = (
         disease_info.get("red_flags")
-        or disease_info.get("warning_signs")
         or "Seek medical care if symptoms become severe or worsen."
     )
 
-    def convert_to_list(value):
-        if isinstance(value, list):
-            return value
-
-        return [
-            item.strip()
-            for item in str(value).split("|")
-            if item.strip()
-        ]
-
     return {
-        "medicines": convert_to_list(medicines),
-        "precautions": convert_to_list(precautions),
-        "red_flags": convert_to_list(red_flags),
+        "medicines": as_list(medicines),
+        "precautions": as_list(precautions),
+        "red_flags": as_list(red_flags),
     }
 
 
 # -------------------------------------------------------------------
-# Prediction and prediction history
+# Prediction and history
 # -------------------------------------------------------------------
 
 def save_prediction(symptoms, predicted_disease, confidence):
-    """
-    Save prediction to history CSV.
-    confidence should be passed as decimal (0.0-1.0) and is converted to percentage for storage.
-    """
+    """Save a prediction. Confidence is a decimal (0.0-1.0), stored as a percentage."""
     try:
         HISTORY_PATH.parent.mkdir(parents=True, exist_ok=True)
 
-        # Convert decimal confidence to percentage for storage
-        confidence_percent = float(confidence) * 100 if isinstance(confidence, (int, float)) else 50.0
-
         history_row = {
-            "timestamp": datetime.now().strftime(
-                "%Y-%m-%d %H:%M:%S"
-            ),
+            "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
             "symptoms": ",".join(symptoms),
             "predicted_disease": predicted_disease,
-            "confidence": f"{confidence_percent:.1f}%",
+            "confidence": f"{float(confidence) * 100:.1f}%",
         }
 
         if HISTORY_PATH.exists():
             history_df = pd.read_csv(HISTORY_PATH)
             history_df = pd.concat(
-                [history_df, pd.DataFrame([history_row])],
-                ignore_index=True,
+                [history_df, pd.DataFrame([history_row])], ignore_index=True
             )
         else:
             history_df = pd.DataFrame([history_row])
@@ -535,7 +432,7 @@ def save_prediction(symptoms, predicted_disease, confidence):
         return True
 
     except Exception as exc:
-        logger.exception("Could not save prediction history: %s", exc)
+        logger.error("Could not save prediction history: %s", exc)
         return False
 
 
@@ -543,89 +440,45 @@ def get_prediction_history():
     try:
         if not HISTORY_PATH.exists():
             return []
-
         return pd.read_csv(HISTORY_PATH).to_dict("records")
-
     except Exception as exc:
-        logger.exception("Could not load history: %s", exc)
+        logger.error("Could not load history: %s", exc)
         return []
 
 
 def make_feature_vector(selected_symptoms):
-    """
-    Build a one-row DataFrame with exactly the saved training feature names
-    and order.
-    """
     if not symptom_columns:
-        raise RuntimeError(
-            "Model symptom columns are unavailable."
-        )
+        raise RuntimeError("Model symptom columns are unavailable.")
 
-    selected_set = {
-        str(symptom).strip().lower()
-        for symptom in selected_symptoms
-    }
+    selected_set = {str(s).strip().lower() for s in selected_symptoms}
 
-    feature_row = {
-        column: int(column in selected_set)
-        for column in symptom_columns
-    }
-
-    return pd.DataFrame(
-        [feature_row],
-        columns=symptom_columns,
-    )
+    feature_row = {column: int(column in selected_set) for column in symptom_columns}
+    return pd.DataFrame([feature_row], columns=symptom_columns)
 
 
 def decode_disease_label(class_value):
-    """
-    Convert the model output into a disease name.
-
-    The corrected training file uses LabelEncoder, so model outputs are
-    integer class labels. The fallback supports models trained on strings.
-    """
     if label_encoder is None:
         return str(class_value)
 
     if isinstance(class_value, (int, np.integer)):
-        return str(
-            label_encoder.inverse_transform(
-                [int(class_value)]
-            )[0]
-        )
+        return str(label_encoder.inverse_transform([int(class_value)])[0])
 
     return str(class_value)
 
 
 def get_top_predictions(probabilities, limit=3):
-    """
-    Get top N predictions from probability array.
-    Returns probabilities as decimals (0.0-1.0), not percentages.
-    """
+    """Return the top predictions. Probabilities stay as decimals (0.0-1.0)."""
     probabilities = np.asarray(probabilities, dtype=float)
+    class_values = getattr(model, "classes_", np.arange(len(probabilities)))
 
-    class_values = getattr(
-        model,
-        "classes_",
-        np.arange(len(probabilities)),
-    )
-
-    ranked_positions = np.argsort(probabilities)[::-1][:limit]
     predictions = []
-
-    for position in ranked_positions:
-        class_value = class_values[position]
-
+    for position in np.argsort(probabilities)[::-1][:limit]:
         predictions.append(
             {
-                "disease": decode_disease_label(class_value),
-                "probability": round(
-                    float(probabilities[position]),  # Keep as decimal 0.0-1.0
-                    4,
-                ),
+                "disease": decode_disease_label(class_values[position]),
+                "probability": round(float(probabilities[position]), 4),
             }
         )
-
     return predictions
 
 
@@ -634,7 +487,6 @@ def get_hospital_recommendations(disease_name):
 
     for map_key, recommendation in diseases_hospital_map.items():
         normalized_map_key = normalize_text(map_key)
-
         if (
             normalized_map_key == disease_key
             or normalized_map_key in disease_key
@@ -646,15 +498,12 @@ def get_hospital_recommendations(disease_name):
         "priority": "medium",
         "specialties": ["general hospital", "clinic"],
         "urgency": "medium",
-        "advice": (
-            "Consult a qualified healthcare professional "
-            "for an appropriate assessment."
-        ),
+        "advice": "Consult a qualified healthcare professional for an appropriate assessment.",
     }
 
 
 # -------------------------------------------------------------------
-# Hospital search functions
+# Hospital search
 # -------------------------------------------------------------------
 
 def valid_coordinates(lat, lon):
@@ -664,10 +513,7 @@ def valid_coordinates(lat, lon):
     except (TypeError, ValueError):
         return None
 
-    if not -90 <= latitude <= 90:
-        return None
-
-    if not -180 <= longitude <= 180:
+    if not -90 <= latitude <= 90 or not -180 <= longitude <= 180:
         return None
 
     return latitude, longitude
@@ -678,26 +524,20 @@ def clamp_radius(radius):
         radius = int(radius)
     except (TypeError, ValueError):
         radius = DEFAULT_RADIUS
-
     return max(MIN_RADIUS, min(radius, MAX_RADIUS))
 
 
 def geocode_location(location_query):
     if not location_query or not location_query.strip():
-        return {
-            "error": "Please enter a city, area, address, or pincode."
-        }
+        return {"error": "Please enter a city, area, address, or pincode."}
 
     try:
-        logger.info("Geocoding location: %s", location_query)
-        
         response = requests.get(
             NOMINATIM_URL,
             params={
                 "q": location_query.strip(),
                 "format": "json",
                 "limit": 1,
-                "addressdetails": 0,
             },
             headers={
                 "User-Agent": USER_AGENT,
@@ -707,48 +547,22 @@ def geocode_location(location_query):
             timeout=10,
         )
 
-        logger.info("Nominatim response status: %d", response.status_code)
-
         if response.status_code == 429:
-            return {
-                "error": (
-                    "Location service is rate-limited. Please wait a moment and try again."
-                )
-            }
+            return {"error": "Location service is busy. Please wait a moment and try again."}
 
         if response.status_code != 200:
-            logger.error("Nominatim error: HTTP %d", response.status_code)
-            return {
-                "error": (
-                    "Location service error. Please try again or use a different location."
-                )
-            }
+            return {"error": "Location service error. Please try again."}
 
         results = response.json()
 
         if not results:
-            logger.warning("No results for location: %s", location_query)
-            return {
-                "error": (
-                    f"Location '{location_query}' not found. Try a major city or area."
-                )
-            }
+            return {"error": f"Location '{location_query}' not found. Try a major city or area."}
 
         result = results[0]
-        coordinates = valid_coordinates(
-            result.get("lat"),
-            result.get("lon"),
-        )
+        coordinates = valid_coordinates(result.get("lat"), result.get("lon"))
 
         if coordinates is None:
-            logger.error("Invalid coordinates from Nominatim")
-            return {
-                "error": (
-                    "Could not determine valid coordinates for this location."
-                )
-            }
-
-        logger.info("Location geocoded: lat=%s, lon=%s", coordinates[0], coordinates[1])
+            return {"error": "Could not determine valid coordinates for this location."}
 
         return {
             "lat": coordinates[0],
@@ -757,71 +571,33 @@ def geocode_location(location_query):
         }
 
     except requests.exceptions.Timeout:
-        logger.error("Geocode timeout for: %s", location_query)
-        return {
-            "error": (
-                "Location search took too long. Check your internet connection and try again."
-            )
-        }
+        return {"error": "Location search took too long. Check your internet connection."}
 
-    except requests.exceptions.ConnectionError:
-        logger.error("Connection error during geocoding")
-        return {
-            "error": (
-                "Could not connect to location service. Check your internet connection."
-            )
-        }
-
-    except requests.exceptions.RequestException as exc:
-        logger.error("Request error during geocoding: %s", exc)
-        return {
-            "error": (
-                "Error connecting to location service. Please try again."
-            )
-        }
-
-    except Exception as exc:
-        logger.error("Unexpected error during geocoding: %s", exc)
-        return {
-            "error": "Unexpected error during location lookup. Please try again."
-        }
+    except requests.exceptions.RequestException:
+        return {"error": "Could not connect to the location service. Check your internet connection."}
 
 
 def build_overpass_query(lat, lon, radius):
-    """Build Overpass QL query for hospitals and clinics"""
+    """Lighter query: hospitals and clinics only, limited result count."""
     return f"""
-[out:json][timeout:30];
+[out:json][timeout:25];
 (
-  node["amenity"="hospital"](around:{radius},{lat},{lon});
-  way["amenity"="hospital"](around:{radius},{lat},{lon});
-  node["amenity"="clinic"](around:{radius},{lat},{lon});
-  way["amenity"="clinic"](around:{radius},{lat},{lon});
+  node["amenity"~"^(hospital|clinic)$"](around:{radius},{lat},{lon});
+  way["amenity"~"^(hospital|clinic)$"](around:{radius},{lat},{lon});
 );
-out center;
+out center 150;
 """
 
 
 def calculate_distance_km(lat1, lon1, lat2, lon2):
     earth_radius_km = 6371.0
 
-    lat1 = radians(lat1)
-    lon1 = radians(lon1)
-    lat2 = radians(lat2)
-    lon2 = radians(lon2)
-
+    lat1, lon1, lat2, lon2 = map(radians, (lat1, lon1, lat2, lon2))
     delta_lat = lat2 - lat1
     delta_lon = lon2 - lon1
 
-    value = (
-        sin(delta_lat / 2) ** 2
-        + cos(lat1)
-        * cos(lat2)
-        * sin(delta_lon / 2) ** 2
-    )
-
-    return earth_radius_km * (
-        2 * atan2(sqrt(value), sqrt(1 - value))
-    )
+    value = sin(delta_lat / 2) ** 2 + cos(lat1) * cos(lat2) * sin(delta_lon / 2) ** 2
+    return earth_radius_km * 2 * atan2(sqrt(value), sqrt(1 - value))
 
 
 def get_element_coordinates(element, fallback_lat, fallback_lon):
@@ -830,36 +606,31 @@ def get_element_coordinates(element, fallback_lat, fallback_lon):
             element["center"].get("lat", fallback_lat),
             element["center"].get("lon", fallback_lon),
         )
-
-    return (
-        element.get("lat", fallback_lat),
-        element.get("lon", fallback_lon),
-    )
+    return (element.get("lat", fallback_lat), element.get("lon", fallback_lon))
 
 
 def format_address(tags, location_query=None):
     if tags.get("addr:full"):
         return tags["addr:full"]
 
-    address_parts = []
-
+    parts = []
     house_number = tags.get("addr:housenumber", "")
     street = tags.get("addr:street", "")
 
     if house_number and street:
-        address_parts.append(f"{house_number} {street}")
+        parts.append(f"{house_number} {street}")
     elif street:
-        address_parts.append(street)
+        parts.append(street)
 
     for key in ("addr:suburb", "addr:city", "addr:state"):
         if tags.get(key):
-            address_parts.append(tags[key])
+            parts.append(tags[key])
 
     if tags.get("addr:postcode"):
-        address_parts.append(tags["addr:postcode"])
+        parts.append(tags["addr:postcode"])
 
-    if address_parts:
-        return ", ".join(address_parts)
+    if parts:
+        return ", ".join(parts)
 
     if location_query:
         return f"Near {location_query}"
@@ -868,134 +639,153 @@ def format_address(tags, location_query=None):
 
 
 def request_overpass(query):
-    """Request hospital data from Overpass API with multiple fallbacks"""
+    """
+    Try each map server in turn.
+    A server is skipped straight away if it errors, times out,
+    or returns something other than valid hospital data.
+    """
     failures = []
 
     for attempt, overpass_url in enumerate(OVERPASS_URLS, 1):
+        logger.info("Map server attempt %d: %s", attempt, overpass_url)
+
         try:
-            logger.info("Overpass attempt %d: %s", attempt, overpass_url)
-            
             response = requests.post(
                 overpass_url,
                 data={"data": query},
-                headers={
-                    "User-Agent": USER_AGENT,
-                    "Accept": "application/json",
-                },
-                timeout=30,  # Single timeout value
+                headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+                timeout=(10, 25),
             )
 
-            logger.info("Overpass response status: %d", response.status_code)
+            if response.status_code != 200:
+                failures.append(f"server {attempt} returned HTTP {response.status_code}")
+                logger.warning("Server %d returned HTTP %d", attempt, response.status_code)
+                continue
 
-            if response.status_code == 200:
+            try:
                 data = response.json()
-                logger.info("Overpass query successful, found %d elements", len(data.get("elements", [])))
-                return data
+            except ValueError:
+                failures.append(f"server {attempt} sent an invalid reply")
+                logger.warning("Server %d sent a non-JSON reply", attempt)
+                continue
 
-            if response.status_code == 429:
-                failures.append("Overpass rate limited (try in 1 minute)")
-            elif response.status_code == 504:
-                failures.append("Overpass service temporarily unavailable")
-            else:
-                failures.append(f"HTTP {response.status_code}")
+            if "elements" not in data:
+                failures.append(f"server {attempt} sent no hospital data")
+                continue
+
+            logger.info("Map server success: %d elements", len(data["elements"]))
+            return data
 
         except requests.exceptions.Timeout:
-            logger.warning("Overpass timeout on attempt %d", attempt)
-            failures.append("Request timeout")
-
-        except requests.exceptions.ConnectionError as exc:
-            logger.warning("Overpass connection error: %s", exc)
-            failures.append("Connection failed")
+            failures.append(f"server {attempt} timed out")
+            logger.warning("Server %d timed out", attempt)
 
         except requests.exceptions.RequestException as exc:
-            logger.warning("Overpass request error: %s", exc)
-            failures.append(f"Request error: {str(exc)[:50]}")
+            failures.append(f"server {attempt} connection failed")
+            logger.warning("Server %d connection error: %s", attempt, exc)
 
-        except Exception as exc:
-            logger.warning("Unexpected error with Overpass: %s", exc)
-            failures.append(f"Error: {str(exc)[:50]}")
-
-        # Wait before trying next server
         if attempt < len(OVERPASS_URLS):
-            time.sleep(2)
+            time.sleep(1)
 
-    error_msg = " | ".join(failures) if failures else "No hospital data available"
-    logger.error("Overpass API failed: %s", error_msg)
-    raise RuntimeError(error_msg)
+    raise RuntimeError(" | ".join(failures) or "no response")
 
 
-def find_nearby_hospitals(
-    location_query=None,
-    lat=None,
-    lon=None,
-    radius=DEFAULT_RADIUS,
-):
+def load_hospital_cache():
+    try:
+        return json.loads(HOSPITAL_CACHE_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def save_hospital_cache(cache_key, result):
+    try:
+        cache = load_hospital_cache()
+        cache[cache_key] = {
+            "saved_at": datetime.now().strftime("%d %b %Y, %H:%M"),
+            "result": result,
+        }
+        HOSPITAL_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        HOSPITAL_CACHE_PATH.write_text(json.dumps(cache, indent=2), encoding="utf-8")
+    except OSError as exc:
+        logger.error("Could not save hospital cache: %s", exc)
+
+OFFLINE_HOSPITALS_PATH = DATA_DIR / "lucknow_hospitals.json"
+
+
+def find_offline_hospitals(lat, lon, radius):
+    try:
+        saved = json.loads(OFFLINE_HOSPITALS_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+    nearby = []
+    for h in saved:
+        d = calculate_distance_km(lat, lon, h["lat"], h["lon"])
+        if d * 1000 <= radius:
+            item = dict(h)
+            item["distance"] = f"{d:.2f} km"
+            item["_d"] = d
+            nearby.append(item)
+
+    if not nearby:
+        return None
+
+    nearby.sort(key=lambda x: x["_d"])
+    for item in nearby:
+        item.pop("_d")
+
+    return {
+        "hospitals": nearby[:50],
+        "count": len(nearby),
+        "search_location": "Lucknow (saved list)",
+        "radius_km": radius / 1000,
+        "offline": True,
+    }
+
+def find_nearby_hospitals(location_query=None, lat=None, lon=None, radius=DEFAULT_RADIUS):
     radius = clamp_radius(radius)
-
     coordinates = valid_coordinates(lat, lon)
 
     if coordinates is None:
-        # Need to geocode location first
         if not location_query or not location_query.strip():
-            return {
-                "error": "Please enter a location (city, area, or address)."
-            }
-        
-        logger.info("Starting geocoding for: %s", location_query)
-        geocoded = geocode_location(location_query)
+            return {"error": "Please enter a location (city, area, or address)."}
 
+        geocoded = geocode_location(location_query)
         if "error" in geocoded:
-            logger.warning("Geocoding failed: %s", geocoded["error"])
             return geocoded
 
         lat = geocoded["lat"]
         lon = geocoded["lon"]
         search_location = geocoded["display_name"]
-        logger.info("Geocoding successful: %s (lat=%s, lon=%s)", search_location, lat, lon)
-
     else:
         lat, lon = coordinates
         search_location = location_query or f"{lat}, {lon}"
-        logger.info("Using provided coordinates: lat=%s, lon=%s", lat, lon)
 
-    query = build_overpass_query(lat, lon, radius)
+    cache_key = f"{lat:.3f},{lon:.3f},{radius}"
 
     try:
-        logger.info("Requesting hospital data for %s (radius: %d m)", search_location, radius)
-        data = request_overpass(query)
+        data = request_overpass(build_overpass_query(lat, lon, radius))
+
     except Exception as exc:
-        error_str = str(exc)
-        logger.exception("Hospital search failed: %s", error_str)
-        
-        # Provide more specific error messages
-        if "rate limited" in error_str.lower():
-            return {
-                "error": (
-                    "Hospital database is temporarily rate-limited. "
-                    "Please wait 1-2 minutes and try again."
-                )
-            }
-        elif "timeout" in error_str.lower():
-            return {
-                "error": (
-                    "Hospital database response took too long. "
-                    "Please try with a smaller radius or try again shortly."
-                )
-            }
-        elif "temporarily unavailable" in error_str.lower():
-            return {
-                "error": (
-                    "Hospital database is temporarily offline. "
-                    "Please try again in a few minutes."
-                )
-            }
-        else:
-            return {
-                "error": (
-                    f"Could not retrieve hospital data: {error_str}. "
-                    "Please try a different location or try again shortly."
-                )
-            }
+        logger.error("Hospital search failed: %s", exc)
+
+        saved = load_hospital_cache().get(cache_key)
+        if saved:
+            result = dict(saved["result"])
+            result["cached_at"] = saved["saved_at"]
+            logger.info("Showing saved results from %s", saved["saved_at"])
+            return result
+        offline = find_offline_hospitals(lat, lon, radius)
+        if offline:
+            logger.info("Showing offline Lucknow list")
+            return offline
+
+        return {
+            "error": (
+                "The hospital map service is busy right now. "
+                "Please try again in a few minutes."
+            )
+        }
 
     hospitals = []
     seen = set()
@@ -1003,21 +793,11 @@ def find_nearby_hospitals(
     for element in data.get("elements", []):
         tags = element.get("tags", {})
 
-        hospital_coordinates = get_element_coordinates(
-            element,
-            lat,
-            lon,
-        )
-
-        valid_hospital_coordinates = valid_coordinates(
-            hospital_coordinates[0],
-            hospital_coordinates[1],
-        )
-
-        if valid_hospital_coordinates is None:
+        hospital_lat, hospital_lon = get_element_coordinates(element, lat, lon)
+        valid = valid_coordinates(hospital_lat, hospital_lon)
+        if valid is None:
             continue
-
-        hospital_lat, hospital_lon = valid_hospital_coordinates
+        hospital_lat, hospital_lon = valid
 
         name = (
             tags.get("name")
@@ -1026,71 +806,41 @@ def find_nearby_hospitals(
             or "Unnamed healthcare facility"
         )
 
-        unique_key = (
-            str(name).strip().lower(),
-            round(hospital_lat, 5),
-            round(hospital_lon, 5),
-        )
-
+        unique_key = (name.strip().lower(), round(hospital_lat, 5), round(hospital_lon, 5))
         if unique_key in seen:
             continue
-
         seen.add(unique_key)
 
-        distance_km = calculate_distance_km(
-            lat,
-            lon,
-            hospital_lat,
-            hospital_lon,
-        )
+        distance_km = calculate_distance_km(lat, lon, hospital_lat, hospital_lon)
 
         hospitals.append(
             {
                 "name": name,
                 "lat": hospital_lat,
                 "lon": hospital_lon,
-                "address": format_address(
-                    tags,
-                    location_query,
-                ),
-                "phone": (
-                    tags.get("phone")
-                    or tags.get("contact:phone")
-                    or ""
-                ),
-                "emergency": (
-                    tags.get("emergency", "").lower() == "yes"
-                ),
-                "website": (
-                    tags.get("website")
-                    or tags.get("contact:website")
-                    or ""
-                ),
-                "type": (
-                    tags.get("amenity")
-                    or tags.get("healthcare")
-                    or "healthcare facility"
-                ),
+                "address": format_address(tags, location_query),
+                "phone": tags.get("phone") or tags.get("contact:phone") or "",
+                "emergency": tags.get("emergency", "").lower() == "yes",
+                "website": tags.get("website") or tags.get("contact:website") or "",
+                "type": tags.get("amenity") or tags.get("healthcare") or "healthcare facility",
                 "distance": f"{distance_km:.2f} km",
                 "distance_value": distance_km,
             }
         )
 
     hospitals.sort(key=lambda item: item["distance_value"])
-
     for hospital in hospitals:
         hospital.pop("distance_value", None)
 
     if not hospitals:
         return {
             "error": (
-                f"No healthcare facilities were found within "
-                f"{radius / 1000:.1f} km of {search_location}. "
-                "Try increasing the radius or using another nearby location."
+                f"No healthcare facilities were found within {radius / 1000:.1f} km "
+                f"of {search_location}. Try a larger radius or a nearby location."
             )
         }
 
-    return {
+    result = {
         "hospitals": hospitals[:50],
         "center": {"lat": lat, "lon": lon},
         "count": len(hospitals),
@@ -1098,9 +848,12 @@ def find_nearby_hospitals(
         "radius_km": radius / 1000,
     }
 
+    save_hospital_cache(cache_key, result)
+    return result
+
 
 # -------------------------------------------------------------------
-# Flask routes
+# Routes
 # -------------------------------------------------------------------
 
 @app.route("/")
@@ -1120,32 +873,25 @@ def predict():
     selected_symptoms = request.form.getlist("symptoms")
 
     if not selected_symptoms:
-        flash(
-            "Please select at least one symptom.",
-            "warning",
-        )
+        flash("Please select at least one symptom.", "warning")
         return redirect(url_for("predict"))
 
     if model is None or label_encoder is None:
         flash(
-            "The prediction model is unavailable. Check the terminal "
-            "for the model-loading error, retrain the model, and restart "
-            "the Flask app.",
+            "The prediction model is unavailable. Check the terminal for the "
+            "model-loading error, retrain the model, and restart the app.",
             "danger",
         )
         return redirect(url_for("predict"))
 
     valid_symptoms = [
-        str(symptom).strip().lower()
-        for symptom in selected_symptoms
-        if str(symptom).strip().lower() in symptom_columns
+        str(s).strip().lower()
+        for s in selected_symptoms
+        if str(s).strip().lower() in symptom_columns
     ]
 
     if not valid_symptoms:
-        flash(
-            "The selected symptoms do not match the trained model.",
-            "danger",
-        )
+        flash("The selected symptoms do not match the trained model.", "danger")
         return redirect(url_for("predict"))
 
     try:
@@ -1154,46 +900,28 @@ def predict():
         prediction_value = model.predict(feature_vector)[0]
         probabilities = model.predict_proba(feature_vector)[0]
 
-        predicted_disease = decode_disease_label(
-            prediction_value
-        )
-
-        top_predictions = get_top_predictions(
-            probabilities,
-            limit=3,
-        )
-
-        # Confidence from top prediction as decimal (0.0-1.0)
+        predicted_disease = decode_disease_label(prediction_value)
+        top_predictions = get_top_predictions(probabilities, limit=3)
         confidence = float(probabilities[np.argmax(probabilities)])
-        
+
         disease_info = get_disease_info(predicted_disease)
-        health_advice = get_health_advice(
-            predicted_disease,
-            disease_info,
-        )
+        health_advice = get_health_advice(predicted_disease, disease_info)
 
         confidence_warning = None
-
         if confidence < 0.5:
             confidence_warning = (
                 "The model confidence is low. This result is uncertain "
                 "and must not be treated as a diagnosis."
             )
 
-        hospital_recommendation = get_hospital_recommendations(
-            predicted_disease
-        )
+        hospital_recommendation = get_hospital_recommendations(predicted_disease)
 
-        save_prediction(
-            valid_symptoms,
-            predicted_disease,
-            confidence,  # Passed as decimal (0.0-1.0), converted to % in save_prediction
-        )
+        save_prediction(valid_symptoms, predicted_disease, confidence)
 
         return render_template(
             "result.html",
             predicted_disease=predicted_disease,
-            confidence=confidence,  # As decimal (0.0-1.0) for template
+            confidence=confidence,
             top_predictions=top_predictions,
             selected_symptoms=valid_symptoms,
             symptoms_display=SYMPTOMS_DISPLAY,
@@ -1207,11 +935,10 @@ def predict():
         )
 
     except Exception as exc:
-        logger.exception("Prediction error: %s", exc)
-
+        logger.error("Prediction error: %s", exc)
         flash(
-            "Prediction failed. Check the terminal error and confirm "
-            "that the model and encoder were trained and saved together.",
+            "Prediction failed. Check the terminal error and confirm that the "
+            "model and encoder were trained and saved together.",
             "danger",
         )
         return redirect(url_for("predict"))
@@ -1226,21 +953,14 @@ def hospitals():
         location = request.form.get("location", "").strip()
         radius = request.form.get("radius", DEFAULT_RADIUS)
 
-        result = find_nearby_hospitals(
-            location_query=location,
-            radius=radius,
-        )
+        result = find_nearby_hospitals(location_query=location, radius=radius)
 
         if "error" in result:
             error = result["error"]
         else:
             results = result
 
-    return render_template(
-        "hospitals.html",
-        results=results,
-        error=error,
-    )
+    return render_template("hospitals.html", results=results, error=error)
 
 
 @app.route("/api/hospitals", methods=["POST"])
@@ -1260,11 +980,9 @@ def hospitals_api():
 
 @app.route("/history")
 def history():
-    predictions = get_prediction_history()
-
     return render_template(
         "history.html",
-        predictions=predictions,
+        predictions=get_prediction_history(),
         symptoms_display=SYMPTOMS_DISPLAY,
     )
 
@@ -1278,7 +996,7 @@ def clear_history():
         else:
             flash("No history to clear.", "info")
     except OSError as exc:
-        logger.exception("Could not clear prediction history: %s", exc)
+        logger.error("Could not clear history: %s", exc)
         flash("Error clearing history.", "danger")
 
     return redirect(url_for("history"))
@@ -1291,40 +1009,14 @@ def about():
 
 @app.route("/debug-model")
 def debug_model():
-    """
-    Temporary route for checking whether the model loaded properly.
-
-    Open:
-    http://127.0.0.1:5000/debug-model
-    """
+    """Diagnostic page: open http://127.0.0.1:5000/debug-model to check the model."""
     return {
         "model_loaded": model is not None,
-        "model_type": (
-            type(model).__name__
-            if model is not None
-            else None
-        ),
+        "model_type": type(model).__name__ if model is not None else None,
         "label_encoder_loaded": label_encoder is not None,
-        "label_encoder_type": (
-            type(label_encoder).__name__
-            if label_encoder is not None
-            else None
-        ),
         "loaded_model_path": loaded_model_path,
         "number_of_features": len(symptom_columns),
         "symptom_columns": symptom_columns,
-        "model_feature_names": (
-            list(model.feature_names_in_)
-            if model is not None
-            and hasattr(model, "feature_names_in_")
-            else None
-        ),
-        "model_expected_feature_count": (
-            int(model.n_features_in_)
-            if model is not None
-            and hasattr(model, "n_features_in_")
-            else None
-        ),
     }
 
 

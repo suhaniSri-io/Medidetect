@@ -1,0 +1,654 @@
+fever,headache,cough,fatigue,nausea,vomiting,sore_throat,body_pain,chest_pain,shortness_of_breath,dizziness,joint_pain,runny_nose,chills,loss_of_appetite,muscle_pain,weakness,sneezing,wheezing,disease,source
+1,0,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,original
+0,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,original
+0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,common cold,original
+1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,common cold,original
+0,0,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,original
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,common cold,original
+1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,common cold,original
+0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,common cold,original
+0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,common cold,original
+1,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,common cold,original
+0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,common cold,original
+0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,common cold,original
+1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,common cold,original
+0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,common cold,original
+0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,common cold,original
+1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,common cold,original
+0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,common cold,original
+0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,common cold,original
+0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,common cold,original
+1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,common cold,original
+1,1,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,viral fever,original
+1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,viral fever,original
+1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,viral fever,original
+1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,viral fever,original
+1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,viral fever,original
+1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,viral fever,original
+1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,viral fever,original
+1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,viral fever,original
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,viral fever,original
+1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,viral fever,original
+1,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,viral fever,original
+1,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,viral fever,original
+1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,viral fever,original
+1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,viral fever,original
+1,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,viral fever,original
+1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,0,viral fever,original
+1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,viral fever,original
+1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,viral fever,original
+1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,viral fever,original
+1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,viral fever,original
+1,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,pneumonia,original
+1,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,pneumonia,original
+1,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,pneumonia,original
+0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,pneumonia,original
+0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,pneumonia,original
+1,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,pneumonia,original
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,asthma,original
+0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,asthma,original
+0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,asthma,original
+0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,asthma,original
+0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,asthma,original
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,asthma,original
+0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,asthma,original
+0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,asthma,original
+0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,asthma,original
+0,0,0,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,heart disease,original
+0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,heart disease,original
+0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,heart disease,original
+0,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,diabetes,original
+0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,original
+0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,diabetes,original
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,diabetes,original
+0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,original
+0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,original
+0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,diabetes,original
+0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,diabetes,original
+0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,diabetes,original
+0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,original
+0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,original
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,diabetes,original
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,diabetes,original
+0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,diabetes,original
+0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,diabetes,original
+0,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,diabetes,original
+0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,diabetes,original
+0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,original
+0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,diabetes,original
+0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,diabetes,original
+0,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,original
+0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,original
+0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,original
+0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,original
+0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,original
+0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,original
+0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,original
+0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,original
+0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,original
+0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,original
+0,1,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,common cold,generated
+0,1,1,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,common cold,generated
+0,0,1,1,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,common cold,generated
+0,0,1,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,common cold,generated
+0,1,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,common cold,generated
+0,0,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,common cold,generated
+0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,common cold,generated
+1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,common cold,generated
+1,0,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,1,0,common cold,generated
+0,1,1,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,common cold,generated
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,common cold,generated
+0,1,1,0,0,0,1,0,0,1,0,0,1,0,0,0,0,1,0,common cold,generated
+0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,common cold,generated
+1,0,1,1,0,0,1,1,0,0,1,0,1,0,0,0,0,1,0,common cold,generated
+0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,common cold,generated
+0,1,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0,common cold,generated
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,common cold,generated
+1,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,common cold,generated
+1,1,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+1,0,1,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,common cold,generated
+1,1,1,0,0,0,1,0,0,0,0,0,1,1,0,0,0,1,0,common cold,generated
+1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+0,1,1,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,common cold,generated
+0,0,1,1,0,0,1,0,0,1,0,0,1,0,0,0,0,1,0,common cold,generated
+0,0,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,common cold,generated
+1,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,common cold,generated
+0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,common cold,generated
+0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,common cold,generated
+0,1,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,common cold,generated
+1,0,1,1,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,common cold,generated
+0,1,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,common cold,generated
+1,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,common cold,generated
+0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,common cold,generated
+0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,common cold,generated
+1,0,1,0,0,0,1,0,0,1,0,0,1,0,0,1,0,1,0,common cold,generated
+0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,common cold,generated
+1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,common cold,generated
+1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,common cold,generated
+1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,common cold,generated
+0,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,1,0,common cold,generated
+0,1,1,0,1,0,1,0,0,0,0,0,1,0,1,0,0,0,0,common cold,generated
+0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+1,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,common cold,generated
+0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,common cold,generated
+1,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+1,0,1,1,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,common cold,generated
+0,1,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,1,0,common cold,generated
+0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,common cold,generated
+1,0,1,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,common cold,generated
+0,1,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+1,0,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,common cold,generated
+1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+0,0,1,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,common cold,generated
+0,0,1,1,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+0,0,1,1,0,1,1,0,1,0,0,0,1,0,0,0,0,0,0,common cold,generated
+1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,common cold,generated
+0,1,1,1,0,0,1,0,0,0,0,1,1,1,0,0,0,1,0,common cold,generated
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,common cold,generated
+0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,common cold,generated
+0,1,1,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,common cold,generated
+1,1,0,1,1,0,0,1,0,0,0,1,0,1,0,1,1,0,0,viral fever,generated
+1,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,viral fever,generated
+1,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,viral fever,generated
+1,0,0,0,0,1,0,1,0,0,0,0,1,1,0,0,0,0,0,viral fever,generated
+1,0,0,0,1,1,0,1,0,0,0,1,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,1,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,viral fever,generated
+1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+1,1,0,1,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,0,1,1,0,1,0,0,0,0,0,0,0,1,1,0,0,viral fever,generated
+1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,viral fever,generated
+1,1,0,0,1,1,0,1,0,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+0,1,0,1,0,0,0,1,1,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+1,1,0,1,0,0,0,1,0,1,0,0,0,1,0,0,1,0,0,viral fever,generated
+1,1,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,1,0,viral fever,generated
+1,1,0,1,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+0,1,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,1,viral fever,generated
+1,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,1,0,0,viral fever,generated
+0,1,0,1,0,1,0,0,1,0,0,1,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,viral fever,generated
+1,1,0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,0,1,viral fever,generated
+1,1,0,0,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,viral fever,generated
+1,1,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,viral fever,generated
+1,1,0,1,0,0,0,1,0,0,0,0,0,1,0,1,1,0,0,viral fever,generated
+1,1,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1,0,0,viral fever,generated
+1,1,0,1,0,1,0,1,0,0,0,0,0,1,0,0,1,0,0,viral fever,generated
+1,1,0,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+1,1,0,1,1,1,0,1,0,0,0,0,0,1,0,1,1,0,0,viral fever,generated
+1,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0,1,0,0,viral fever,generated
+0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,viral fever,generated
+1,0,1,0,0,0,0,1,0,0,0,1,0,1,0,1,0,1,0,viral fever,generated
+1,1,0,0,0,1,1,1,0,0,0,0,0,1,0,0,1,0,0,viral fever,generated
+1,0,0,0,0,1,0,1,0,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,viral fever,generated
+0,1,0,1,1,1,0,1,0,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+1,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,1,0,viral fever,generated
+1,0,0,1,1,1,0,1,0,0,0,1,1,1,0,1,0,0,0,viral fever,generated
+1,1,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,viral fever,generated
+1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,viral fever,generated
+1,0,0,0,0,1,0,1,0,0,0,0,0,1,0,1,0,0,1,viral fever,generated
+1,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,viral fever,generated
+0,1,0,0,0,1,0,1,0,0,1,0,0,1,0,0,1,0,0,viral fever,generated
+1,1,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,viral fever,generated
+1,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,viral fever,generated
+0,0,0,1,1,1,0,0,0,0,0,1,0,1,0,0,1,0,0,viral fever,generated
+0,1,0,0,0,1,0,1,0,0,0,1,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0,1,0,0,viral fever,generated
+1,1,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+1,1,1,0,1,0,1,0,0,0,1,0,0,1,0,0,1,0,0,viral fever,generated
+1,1,0,1,0,1,0,1,0,0,0,1,0,1,0,0,1,0,0,viral fever,generated
+1,1,0,0,1,1,0,0,0,0,0,1,0,1,0,1,1,0,0,viral fever,generated
+1,1,0,1,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,viral fever,generated
+0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,viral fever,generated
+0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,viral fever,generated
+0,1,0,1,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,viral fever,generated
+1,1,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,1,1,0,0,1,0,0,1,1,0,1,0,1,0,0,0,viral fever,generated
+1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,viral fever,generated
+1,1,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,viral fever,generated
+1,1,0,0,0,0,0,1,0,0,0,0,0,1,1,1,0,0,0,viral fever,generated
+1,1,0,0,0,1,0,1,0,0,0,0,0,1,0,1,0,0,0,viral fever,generated
+1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,viral fever,generated
+0,0,0,1,0,1,0,1,0,0,0,1,0,1,0,0,1,0,0,viral fever,generated
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,1,0,0,viral fever,generated
+1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,viral fever,generated
+1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,viral fever,generated
+0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,viral fever,generated
+1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,viral fever,generated
+1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,viral fever,generated
+1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,1,0,0,viral fever,generated
+0,0,0,0,0,1,0,1,0,0,0,1,0,1,0,0,1,0,0,viral fever,generated
+1,1,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,viral fever,generated
+1,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0,pneumonia,generated
+0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,pneumonia,generated
+1,0,1,0,0,0,0,1,1,1,0,1,0,0,0,0,0,1,0,pneumonia,generated
+1,0,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,pneumonia,generated
+0,1,1,0,0,0,1,0,1,1,0,0,0,0,1,0,0,0,0,pneumonia,generated
+1,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,pneumonia,generated
+0,0,1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,pneumonia,generated
+1,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,pneumonia,generated
+1,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,1,0,0,pneumonia,generated
+1,0,1,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,pneumonia,generated
+1,0,1,1,0,1,0,1,0,1,0,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,0,0,0,0,0,0,1,1,0,0,0,1,1,0,1,0,0,pneumonia,generated
+0,0,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,0,0,0,0,1,0,1,1,0,0,1,0,0,1,0,0,pneumonia,generated
+1,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,pneumonia,generated
+1,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,pneumonia,generated
+1,0,1,0,0,0,0,1,1,1,0,0,0,1,0,0,1,0,0,pneumonia,generated
+0,0,1,0,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,0,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,pneumonia,generated
+1,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,1,0,0,pneumonia,generated
+1,0,1,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,1,pneumonia,generated
+0,0,1,0,1,0,0,0,1,1,0,0,1,0,0,0,0,0,0,pneumonia,generated
+1,0,1,1,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,1,0,pneumonia,generated
+0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,pneumonia,generated
+1,0,1,1,0,1,1,0,1,1,0,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,1,0,0,0,0,0,1,1,0,0,0,1,0,0,1,1,0,pneumonia,generated
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,pneumonia,generated
+0,0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,pneumonia,generated
+1,0,0,1,0,0,0,0,1,0,0,1,0,1,0,0,1,0,0,pneumonia,generated
+1,0,0,1,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,pneumonia,generated
+1,1,0,1,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,pneumonia,generated
+1,0,1,1,0,0,0,0,1,1,0,1,0,1,0,0,1,0,1,pneumonia,generated
+1,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,pneumonia,generated
+1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,pneumonia,generated
+0,0,1,0,0,0,0,1,0,1,0,0,0,1,0,0,1,0,0,pneumonia,generated
+1,0,1,0,0,0,0,0,1,1,1,0,1,1,0,0,0,0,0,pneumonia,generated
+1,0,1,0,0,0,0,0,1,1,1,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,1,0,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,pneumonia,generated
+1,0,1,0,1,0,0,0,1,1,0,1,0,1,0,0,1,0,0,pneumonia,generated
+1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,1,0,pneumonia,generated
+1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,0,0,0,0,1,1,1,0,0,1,0,0,0,0,0,0,pneumonia,generated
+1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,0,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,pneumonia,generated
+1,0,1,1,0,0,0,1,1,1,0,0,0,0,0,0,1,0,1,pneumonia,generated
+0,0,1,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,pneumonia,generated
+1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,pneumonia,generated
+1,0,1,0,0,0,0,1,1,0,0,0,1,1,0,1,1,0,0,pneumonia,generated
+1,0,0,1,0,0,1,1,1,1,0,1,0,1,0,1,1,0,0,pneumonia,generated
+1,0,1,1,0,0,0,0,0,1,0,0,0,0,1,0,1,0,0,pneumonia,generated
+1,0,1,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,pneumonia,generated
+1,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,pneumonia,generated
+0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,1,0,1,0,pneumonia,generated
+0,1,1,0,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,pneumonia,generated
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,pneumonia,generated
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,asthma,generated
+0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,asthma,generated
+1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,asthma,generated
+0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,asthma,generated
+0,0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,asthma,generated
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,asthma,generated
+0,0,1,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,0,0,0,1,0,0,1,1,0,0,1,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,asthma,generated
+0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,1,asthma,generated
+0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,asthma,generated
+0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,asthma,generated
+0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,asthma,generated
+0,0,1,1,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,asthma,generated
+0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,asthma,generated
+0,0,1,1,0,0,0,0,1,0,0,0,0,1,0,1,0,0,1,asthma,generated
+0,0,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,asthma,generated
+0,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+1,1,0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,1,asthma,generated
+0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,asthma,generated
+0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,asthma,generated
+0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+1,0,1,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,asthma,generated
+0,0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,asthma,generated
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,asthma,generated
+0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,1,asthma,generated
+0,0,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,asthma,generated
+0,0,1,1,0,0,0,0,1,1,0,1,0,0,1,0,0,0,1,asthma,generated
+0,0,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,1,0,0,1,0,1,1,1,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,asthma,generated
+1,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,asthma,generated
+1,0,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,asthma,generated
+0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,1,1,asthma,generated
+0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,asthma,generated
+0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,asthma,generated
+0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,asthma,generated
+0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,0,0,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,asthma,generated
+0,0,1,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,1,asthma,generated
+1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,1,1,0,0,0,0,1,1,0,0,0,1,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,asthma,generated
+0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,asthma,generated
+0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1,asthma,generated
+0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,1,asthma,generated
+0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,asthma,generated
+0,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,asthma,generated
+0,0,0,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,asthma,generated
+0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,asthma,generated
+0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,asthma,generated
+0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,asthma,generated
+0,0,0,1,1,0,0,0,1,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,1,0,0,1,1,0,1,1,0,1,0,0,1,0,0,0,heart disease,generated
+0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,1,0,0,0,1,0,1,1,0,0,1,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,1,1,1,0,0,0,1,0,1,0,0,heart disease,generated
+0,0,1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,1,0,0,0,0,1,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,heart disease,generated
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,1,0,0,0,heart disease,generated
+0,0,0,0,1,0,0,1,1,1,0,0,0,1,0,0,1,0,0,heart disease,generated
+0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,heart disease,generated
+1,0,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,1,0,1,0,1,1,0,0,0,0,1,0,1,0,0,heart disease,generated
+0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+1,0,0,1,0,0,0,1,1,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+1,0,0,1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,heart disease,generated
+0,0,1,1,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,1,0,0,1,1,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,0,0,0,1,0,1,1,0,0,0,1,0,0,0,0,heart disease,generated
+0,0,0,0,1,0,0,1,0,1,1,1,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,1,0,0,1,1,0,1,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,1,0,0,1,1,1,0,0,1,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,1,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+1,0,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,1,0,0,0,0,1,1,1,0,0,1,0,0,0,0,0,heart disease,generated
+0,0,0,0,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0,heart disease,generated
+0,0,0,1,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,1,0,1,1,1,1,0,0,1,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,1,0,0,0,1,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+1,0,0,0,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,1,1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,1,0,heart disease,generated
+0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,heart disease,generated
+1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,1,0,0,heart disease,generated
+0,0,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,1,0,0,heart disease,generated
+0,0,0,1,0,1,0,1,1,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,heart disease,generated
+0,0,0,0,1,0,0,0,1,0,1,0,0,1,0,0,1,0,0,heart disease,generated
+0,0,0,1,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,heart disease,generated
+0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,heart disease,generated
+0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,heart disease,generated
+0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,heart disease,generated
+0,0,0,0,1,0,0,1,1,1,1,0,0,0,0,1,0,0,0,heart disease,generated
+0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,heart disease,generated
+0,0,0,0,1,0,0,0,1,1,1,0,0,0,0,0,1,1,0,heart disease,generated
+1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,heart disease,generated
+0,0,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,1,0,1,0,0,0,1,0,0,1,0,0,0,1,0,0,1,0,diabetes,generated
+0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,1,0,1,0,1,0,1,0,0,0,0,0,0,1,0,1,0,0,diabetes,generated
+1,1,0,1,0,1,0,1,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,diabetes,generated
+0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,diabetes,generated
+0,0,0,1,0,1,0,1,0,0,0,0,0,1,1,0,1,0,0,diabetes,generated
+0,0,0,1,0,1,0,1,0,0,1,0,0,0,1,1,0,0,0,diabetes,generated
+0,1,0,0,0,0,0,0,1,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,diabetes,generated
+0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,1,0,1,0,1,0,1,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,1,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,1,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,0,1,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,diabetes,generated
+0,1,0,1,1,0,0,1,0,0,1,0,0,0,1,1,0,0,0,diabetes,generated
+0,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+1,0,0,1,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,1,0,1,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,1,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,diabetes,generated
+0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0,0,diabetes,generated
+0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,1,0,1,0,0,0,1,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,diabetes,generated
+0,0,0,1,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,0,0,1,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+1,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,diabetes,generated
+0,0,0,1,0,0,1,0,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,1,1,diabetes,generated
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,1,0,0,diabetes,generated
+0,0,0,1,1,0,0,0,0,0,1,0,0,1,1,0,0,0,0,diabetes,generated
+0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0,0,0,diabetes,generated
+0,1,0,1,1,0,0,1,0,0,1,0,0,0,0,1,0,0,0,diabetes,generated
+0,1,0,0,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,1,0,1,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,1,0,0,0,0,1,0,1,0,1,0,0,diabetes,generated
+0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,diabetes,generated
+0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,diabetes,generated
+0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,diabetes,generated
+0,1,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,diabetes,generated
+0,1,0,1,0,1,0,0,0,1,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0,diabetes,generated
+0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,diabetes,generated
+0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,diabetes,generated
+0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,1,1,0,0,diabetes,generated
+0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,diabetes,generated
+0,1,0,1,0,0,0,1,0,0,1,1,0,0,0,0,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,diabetes,generated
+0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,diabetes,generated
+0,1,0,1,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+1,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,diabetes,generated
+0,1,0,1,1,0,0,1,0,0,1,0,1,0,0,0,1,0,1,diabetes,generated
+0,1,0,1,0,0,0,0,0,0,1,0,0,0,1,0,1,1,0,diabetes,generated
+1,1,1,1,0,0,0,0,0,0,1,0,0,0,1,1,1,0,0,diabetes,generated
+0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,allergic rhinitis,generated
+0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,1,0,1,1,1,0,0,0,0,1,0,0,0,0,1,1,allergic rhinitis,generated
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,allergic rhinitis,generated
+1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,1,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,1,1,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,generated
+0,0,1,0,0,1,1,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,allergic rhinitis,generated
+0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,1,1,0,0,0,1,0,0,1,0,0,1,1,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,1,0,1,0,allergic rhinitis,generated
+0,0,0,0,0,0,1,0,0,0,0,1,1,0,1,0,0,1,0,allergic rhinitis,generated
+0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1,1,0,allergic rhinitis,generated
+0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,1,0,1,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,allergic rhinitis,generated
+0,0,0,0,1,0,1,1,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,1,0,1,0,allergic rhinitis,generated
+0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,allergic rhinitis,generated
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,allergic rhinitis,generated
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,allergic rhinitis,generated
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,allergic rhinitis,generated
+0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,allergic rhinitis,generated
+0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,allergic rhinitis,generated
+0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,1,0,allergic rhinitis,generated
+0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,generated
+0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,allergic rhinitis,generated
+0,1,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,allergic rhinitis,generated
+0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,1,0,allergic rhinitis,generated
+0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,allergic rhinitis,generated
+1,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,allergic rhinitis,generated
+0,0,1,0,1,0,1,0,1,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,1,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+1,0,0,0,0,0,1,0,1,0,0,0,1,0,0,1,0,1,0,allergic rhinitis,generated
+0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,allergic rhinitis,generated
+0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,allergic rhinitis,generated
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,allergic rhinitis,generated
+0,0,1,0,0,1,1,0,0,0,0,0,1,1,0,0,0,0,0,allergic rhinitis,generated
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,allergic rhinitis,generated
+0,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,allergic rhinitis,generated
+0,1,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,allergic rhinitis,generated
+0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,allergic rhinitis,generated
+1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,0,allergic rhinitis,generated
+0,0,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,allergic rhinitis,generated
+0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,1,0,allergic rhinitis,generated
+0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,allergic rhinitis,generated

@@ -1,0 +1,3222 @@
+[
+  {
+    "name": "Devishiv Hospital, Lucknow",
+    "lat": 26.8746885,
+    "lon": 80.9603472,
+    "address": "B-328-B, Sector B, Mahanagar., Near Mount Carmal School",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Avadh Hospital And Heart Centre",
+    "lat": 26.8024464,
+    "lon": 80.8957547,
+    "address": "Avadh Hospital Chauraha, 9-D, Singar Nagar, Kanpur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Saraswathi Hospital and Research Centre",
+    "lat": 26.8929536,
+    "lon": 81.0676311,
+    "address": "233, Tiwariganj,Faizabad Road,Via Chinhat",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Unnamed healthcare facility",
+    "lat": 26.9188249,
+    "lon": 80.9777199,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Unnamed healthcare facility",
+    "lat": 26.9044958,
+    "lon": 80.9745792,
+    "address": "Kanchana Bihari Marg",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Jagrani Hospital",
+    "lat": 26.8977996,
+    "lon": 80.9687508,
+    "address": "C-50/51, Trimurnigram,Ring Road,Kalyanpur",
+    "phone": "",
+    "website": "dietician.jagranihospital.com",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Unnamed healthcare facility",
+    "lat": 26.8176012,
+    "lon": 80.94033,
+    "address": "Sadar Cantt",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ajanta Hospital & IVF Centre",
+    "lat": 26.8146397,
+    "lon": 80.9044751,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Mansarovar Eye Hospital",
+    "lat": 26.8418872,
+    "lon": 80.9399218,
+    "address": "#57/53, Vidhan Sabha Marg,Opposite Akashvani",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Vaishali Maternity and Infertility Centre",
+    "lat": 26.7902712,
+    "lon": 80.913268,
+    "address": "K-956-961, Aashiana Colony",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ganga Childrens Hospital",
+    "lat": 26.7905447,
+    "lon": 80.898027,
+    "address": "Nh 1, Sector D(Adjacent To Community Hall),Lda Colony ,Kanpur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Saroj Hospital and Research Centre",
+    "lat": 26.8270831,
+    "lon": 80.8660483,
+    "address": "No. 1-B, Bara Birwa,Kanpur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Rida Nursing Home",
+    "lat": 26.8722807,
+    "lon": 80.9764923,
+    "address": "Rida Nursing Home ,1, Sector-9, Vikas Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Raj Chandra Hospital And Research Centre",
+    "lat": 26.799298,
+    "lon": 80.9056827,
+    "address": "4 And 8, Damodar Nagar, V I P Road, Alanbagh",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sadbhavna Medical and Trauma Centre",
+    "lat": 26.8507359,
+    "lon": 80.8767825,
+    "address": "Khinni Chauraha,Alamnagar Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Metro Hospital and Trauma Centre",
+    "lat": 26.8595311,
+    "lon": 80.9898859,
+    "address": "1/25, Vijay Khand, Gomti Nagar, Lucknow,Near Lohia Park, Gomti Nagar(Over Bridge)",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Rida Hospital",
+    "lat": 26.8896937,
+    "lon": 80.9622954,
+    "address": "301/1, Sector- 9, Vikas Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Shri Hari Kamal Netra Neelaym and Laser Centre",
+    "lat": 26.8966428,
+    "lon": 80.9547544,
+    "address": "C-20, Sector-M, Near -Gulacheen Mandir, (Infront Of Metro Club) Kursi Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Safiya Clinic and Nursing Home",
+    "lat": 26.8528432,
+    "lon": 80.9248924,
+    "address": "Haider Mirza Road Golaganj",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Rishi Hospital",
+    "lat": 26.8663756,
+    "lon": 81.0220738,
+    "address": "4/33, Vijyant Khand, Kathauta Chauraha Rd, Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ranjana Nursing and Maternity Home",
+    "lat": 26.8487999,
+    "lon": 80.9039091,
+    "address": "M .I. G -9, Aishbagh, L.D.A Colony",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr.Shyama Prasad Mukherjee (Civil) Hospital",
+    "lat": 26.8446682,
+    "lon": 80.9489809,
+    "address": "Park Rd,Hazratgunj",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Varshney Clinic and Hospital",
+    "lat": 26.8907187,
+    "lon": 80.9353687,
+    "address": "Opp-Naveen Galla Mandi , Tarun Dharam Kanta, Sitapur Road",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Nishat Hospital",
+    "lat": 26.8504049,
+    "lon": 80.936254,
+    "address": "3, J. C. Bose Marg, Lal Bagh",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Get-Well Hospital",
+    "lat": 26.8964072,
+    "lon": 80.9547467,
+    "address": "C-16,Sector-M,Aliganj.Kursi Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Jan Kalyan Eye Hospiyal",
+    "lat": 26.8783845,
+    "lon": 80.9789613,
+    "address": "A-1040, Indra Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Surya Hospital",
+    "lat": 26.7951291,
+    "lon": 80.9165476,
+    "address": "Sec-1, LDA Colony, (Near Khazana Market), Kanpur-Lucknow Road",
+    "phone": "",
+    "website": "https://suryahospital.co.in/",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Modern Pathology and Diagnostic Center",
+    "lat": 26.8510595,
+    "lon": 81.0097302,
+    "address": "2/17, Vinay Khand, Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Urmil Hospital, Lucknow",
+    "lat": 26.9024338,
+    "lon": 80.9382574,
+    "address": "Priyadarshani Colony,Sitapur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Nav Jeevan Nursing Home",
+    "lat": 26.8330813,
+    "lon": 80.8755521,
+    "address": "Rajaji Puram",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Abhinav Drishti Eye Hospital",
+    "lat": 26.878323,
+    "lon": 80.9538938,
+    "address": "B - 719, Sec - C, Mahanagar, Near Channi Lal Crossing",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Chandra Mother And Eye Care Pvt Ltd",
+    "lat": 26.8661579,
+    "lon": 81.0056037,
+    "address": "4/43, Vivek Khand Opp: Central School, Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Saral Krishna Hospital",
+    "lat": 26.891931,
+    "lon": 80.9450716,
+    "address": "B-11, Sector-E, Aliganj, Opposite Kendriya Bhawan, Purania, Aliganj",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ajanta Hospital and Ivf Centre Pvt. Limited",
+    "lat": 26.8157204,
+    "lon": 80.9051429,
+    "address": "765, Alambagh,Near Krishna Cinema, Kanpur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Garg Ophthalmic Centre",
+    "lat": 26.8753527,
+    "lon": 80.936797,
+    "address": "B-54, Nirala Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Dewa Hospital, Jankipuram",
+    "lat": 26.9145412,
+    "lon": 80.9607169,
+    "address": "2/897A,Sector-H,Jankipuram",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Biraj Maternity and Child Care",
+    "lat": 26.7813383,
+    "lon": 80.8987632,
+    "address": "Md-22, Sector D-1, Lda Coloy, Kanpur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Tc Eye Care",
+    "lat": 26.8586631,
+    "lon": 81.0074189,
+    "address": "B-5/37, Vinay Khand, Near Railway Station,Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Prabhkar Medical Centre",
+    "lat": 26.9034671,
+    "lon": 80.939966,
+    "address": "B-1/21, Sector - Q, Aliganj",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Chiranjeev Hospital and Heart Centre",
+    "lat": 26.8577682,
+    "lon": 80.9943619,
+    "address": "2/57, Vijay, Khand, Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ankur Nursing Home",
+    "lat": 26.8417269,
+    "lon": 80.8750592,
+    "address": "F-2314, Rajaji Puram",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Shalimar Hospital",
+    "lat": 26.8761679,
+    "lon": 80.9776597,
+    "address": "A-989, Indira Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Vishwas Eye and Laser Centre",
+    "lat": 26.8457355,
+    "lon": 81.0058692,
+    "address": "5/452, Viram Khand-5, Hig Duplex, Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "The South City Hospital and Trauma Centre",
+    "lat": 26.7711457,
+    "lon": 80.9430787,
+    "address": "A-172,Southe City,Raibareilly Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Govind Hospital and Research Centre",
+    "lat": 26.7859225,
+    "lon": 80.9303905,
+    "address": "2/519, Ruchi Khand-2, Sharda Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Devika Surgical And Maternity Clinic",
+    "lat": 26.8850431,
+    "lon": 80.9368023,
+    "address": "B-25, Sector-C, Aliganj",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Rml Mehrotra Pathology",
+    "lat": 26.8783457,
+    "lon": 80.9326704,
+    "address": "B-171, Nirala Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Jeevan Hospital And Trauma Centre",
+    "lat": 26.8971164,
+    "lon": 80.9368868,
+    "address": "1/95-96 Priyadarshini Colony",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sun Eye Hospital And Laser Centre Pvt Ltd",
+    "lat": 26.8068548,
+    "lon": 80.8961092,
+    "address": "57- B, Singar Nagar, Alambagh",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Precision Eye Care",
+    "lat": 26.8858601,
+    "lon": 80.9381582,
+    "address": "A1/11, Sector B, Aliganj",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Surgical and Maternity Centre Ahuja Hospital",
+    "lat": 26.8540339,
+    "lon": 81.0002527,
+    "address": "4/488 Vivek Khand Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Eye-Q Super Speciality Eye Hospitals, Rajajipuram",
+    "lat": 26.8401773,
+    "lon": 80.8764888,
+    "address": "2025 - E Block, Near Dena Bank, Rajajipuram",
+    "phone": "",
+    "website": "https://eyeqindia.com/",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Mayo Medical Centre Pvt.Ltd",
+    "lat": 26.8512145,
+    "lon": 80.9965847,
+    "address": "VIKAS KHAND-II, GOMTI NAGAR, LUCKNOW",
+    "phone": "",
+    "website": "https://www.mayomedicalcentre.com/contact.html",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr. Rama Bhatnagar Nursing Home",
+    "lat": 26.7920502,
+    "lon": 80.8907247,
+    "address": "Baldikhera, Kanpur Road",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Kapoor Surgical Nursing Home",
+    "lat": 26.8748096,
+    "lon": 80.9341127,
+    "address": "C-398, Nirala Nagar, Shanker Nagar Crossin",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Shiva Hospital, Lucknow",
+    "lat": 26.8993812,
+    "lon": 80.9618992,
+    "address": "Bhatt Market, In Front Of 3/551, Vikas Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Harsha Hospital, Lucknow",
+    "lat": 26.8967834,
+    "lon": 80.9337847,
+    "address": "1/182 Sector C, Priyadarshini Colony Sitapur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Lucknow Gastroenterology and Gynaecology Centre",
+    "lat": 26.8748754,
+    "lon": 80.9402738,
+    "address": "B-127, Nirala Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Raj Scanning Ltd and Lucknow Cancer Institute",
+    "lat": 26.8468326,
+    "lon": 80.9612767,
+    "address": "2 Lucknow Cancer Institute, 1 Manas Nagar, Jaimau",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Rajendra Nagar Hospital",
+    "lat": 26.8407611,
+    "lon": 80.9179697,
+    "address": "74, Rajendra Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Aliganj Orthopadic and Orthoscopy Centre",
+    "lat": 26.8943447,
+    "lon": 80.9422197,
+    "address": "B-70, Sector- H, Aliganj",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Pankaj Ent",
+    "lat": 26.808002,
+    "lon": 80.8963995,
+    "address": "56 C, Singar Nagar, Kanpur Road, Alambagh",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Brijraj Hospital",
+    "lat": 26.871304,
+    "lon": 80.900654,
+    "address": "Tehseenganj Crossing, Hardoi Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sawhney Nursing Home",
+    "lat": 26.8220295,
+    "lon": 80.9118906,
+    "address": "56, Patel Nagar, Alambagh",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Kilkari Shishu and Bal Chikitsa",
+    "lat": 26.8654616,
+    "lon": 80.9107393,
+    "address": "311/19, Hamid Buliding, Kamla Nehru Marg,Chowk",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "M V Hospital and Research Centre",
+    "lat": 26.86873,
+    "lon": 80.9069976,
+    "address": "314/30, Mirza Chowk",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr Subodh Agrawal Memorial (SAM) Eye Hospital",
+    "lat": 26.8578047,
+    "lon": 80.9424175,
+    "address": "No. 21/31, 3C Tilak Marg (Off Rana Pratap Marg),Hazratganj",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sheela Health Care",
+    "lat": 26.8124032,
+    "lon": 80.9085151,
+    "address": "Anand Bhawan, Om Nagar Alambagh",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Lovee Shubh Clinic Private Limited",
+    "lat": 26.8576204,
+    "lon": 80.9955132,
+    "address": "B3/75, Vivek Khand, Gomti Nagar, Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Satyam Nursing Home, Lucknow",
+    "lat": 26.8495238,
+    "lon": 80.9095041,
+    "address": "268/257, Ramnagar, Near Watertank, Aishbagh",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Vishal Hospital and Heart Centre",
+    "lat": 26.9104561,
+    "lon": 80.9518227,
+    "address": "B-1/32, Sector - G,Jankipuram",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Pulse Hospital and Trauma Centre",
+    "lat": 26.7604851,
+    "lon": 80.9502523,
+    "address": "3M/11, Varindavan-2,Raibarely Road,Behind Sardar Patel Dental Hospital",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Chandra Hospital, Lucknow",
+    "lat": 26.8789677,
+    "lon": 81.0361232,
+    "address": "Mohibullapur,Near Overbridge ,Madiyaon Police Station , Sitapur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Jivan Jyoti Surgical Center and Nursing Home",
+    "lat": 26.8806957,
+    "lon": 80.9850076,
+    "address": "No. B-2432, Indra Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Daliganj Hospital",
+    "lat": 26.8715497,
+    "lon": 80.9284915,
+    "address": "Mausamganj, Panna Lal Road Daliganj",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "New Metro Hospital",
+    "lat": 26.8629696,
+    "lon": 80.9101506,
+    "address": "Opp Patanala, Police Chowki, Near K G M U, Nakkhas Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Healing Touch Nursing Home",
+    "lat": 26.8581002,
+    "lon": 80.9569243,
+    "address": "1/2, Gokhale Marg",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "S. C. Trivedi Memorial Mother and Child Trust Hospital",
+    "lat": 26.8915808,
+    "lon": 80.946484,
+    "address": "A1/7, Sector-H, Aliganj, Near Kenderiya Bhawan",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Tender Care Nursing Home",
+    "lat": 26.8896217,
+    "lon": 80.9703876,
+    "address": "Behind Tata United Motors, Khurram Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Sushrut Hospital Maternity and Trauma Centre",
+    "lat": 26.8962346,
+    "lon": 80.9360992,
+    "address": "Sector - D, Priyadarshani Colony, Sitapur Road, Near Kiran Gas Agency",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Shyam Hospital and Research Center",
+    "lat": 26.7389175,
+    "lon": 80.8561633,
+    "address": "Scooter India Chauraha, Gauri Bazar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Rukhsana Medical and Trauma Centre",
+    "lat": 26.8559474,
+    "lon": 80.9033789,
+    "address": "20, Deen Dayal Road ,Asharfabad Nakkhas",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Shriram Hospital",
+    "lat": 26.877733,
+    "lon": 80.9787894,
+    "address": "A-1030, A-Block,Indra Nagar ,Shalimar Crossing",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Javitri Hospital",
+    "lat": 26.7789033,
+    "lon": 80.9422975,
+    "address": "Raibareli Road, Telibagh",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Arushi Medical Center",
+    "lat": 26.8969322,
+    "lon": 80.9419575,
+    "address": "B-1/31, Sector - K, Aliganj",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Jwala Hospital",
+    "lat": 26.8830384,
+    "lon": 80.9962669,
+    "address": "D-2226, Indira Nagar Munshi Pulia, Ring Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Neera Hospital - Lucknow",
+    "lat": 26.8851346,
+    "lon": 80.9515183,
+    "address": "B - 2, Mahanagar Extension, Aliganj Crossing",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Miranda Clinic",
+    "lat": 26.834993,
+    "lon": 80.909872,
+    "address": "No.72, Aishbagh Rd, Nehru Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Tahilyani Nursing Home Endoscopic Center",
+    "lat": 26.8491624,
+    "lon": 80.9964592,
+    "address": "Vikas Khand- 3/165 - A, Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Shifa Nursing Home(Pvt)Ltd",
+    "lat": 26.8571203,
+    "lon": 80.9052703,
+    "address": "Tulsi Das Marg,Nakkhas",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Nur Manzil Psychiatric Centre",
+    "lat": 26.8479776,
+    "lon": 80.9360737,
+    "address": "Kaiserbagh Officer's Colony, Lalbagh",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Chandra Prabha Nursing Home",
+    "lat": 26.7973043,
+    "lon": 80.8852771,
+    "address": "M-62 Indra Lok Khishna Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Kamla Devi Memorial Hospital And Fertility Centre",
+    "lat": 26.8411505,
+    "lon": 80.9260262,
+    "address": "80-B, Gautam Budh Marg, Opposite shree Geeta Bhawan",
+    "phone": "",
+    "website": "https://www.kamladeviivf.com/",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Pawars Clinic",
+    "lat": 26.8939284,
+    "lon": 80.9503508,
+    "address": "B-1/184, Sector-G, Opposite Indian Institute Of Hotel Management, Near Lda Stadium, Aliganj",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Indira Gandhi Eye Hospital And Research Centre",
+    "lat": 26.8508471,
+    "lon": 80.9325202,
+    "address": "1, B.N. Road, Kaiserbagh",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Hanumant Endosurgery Center",
+    "lat": 26.8485713,
+    "lon": 80.9881197,
+    "address": "(Super Speciality Center) 3/306, Vishal Khand , Gomtinagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "F.I. Hosptial",
+    "lat": 26.8420895,
+    "lon": 80.9369887,
+    "address": "# 37, Cantt. Road, Near Burlington Crossing, Hussain Ganj",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Medical Care Centre and Hospital",
+    "lat": 26.8102996,
+    "lon": 80.9003149,
+    "address": "Laxmi Complex , Kanpur Road, Alambagh",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Centre For Neurosciences and Trauma",
+    "lat": 26.885982,
+    "lon": 80.9811422,
+    "address": "20/154, Sector-25 Crossing, Indira Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "B. N. K. Hospital",
+    "lat": 26.8794653,
+    "lon": 80.9326687,
+    "address": "B1/196, Nirala Nagar,Near Dali Ganj Railway Crossing",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Suri Medical Foundation Hospital",
+    "lat": 26.8724637,
+    "lon": 80.9785107,
+    "address": "Shree Rhaghav Bhawan , Reliance Web World , A-26, Indira Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sukriti Eye Care Clinic Pvt Ltd",
+    "lat": 26.8826071,
+    "lon": 80.94825,
+    "address": "B-3, Kapoorthala Bagh, Kursi Road",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Kilkari Child and Mother Care Centre",
+    "lat": 26.8938644,
+    "lon": 80.9364402,
+    "address": "Hig1/20-B,Sector-B, Priyadarshini Colony,Sitapur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Gayatri Hospital, Lucknow",
+    "lat": 26.8697132,
+    "lon": 80.9782691,
+    "address": "20, Ravindra Palli, Faizabad, road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Globe Medicare",
+    "lat": 26.8747475,
+    "lon": 80.9415139,
+    "address": "A-3, Nirala Nagar",
+    "phone": "",
+    "website": "https://globemedicare.in/",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr Begs Child Care",
+    "lat": 26.8505198,
+    "lon": 80.959961,
+    "address": "Dalibagh Enclave Road, Pinki Apartment, Near Ganna Sansthan",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Zainiss Hospital",
+    "lat": 26.858501,
+    "lon": 80.9968033,
+    "address": "Health Center Vivek Khand-11, Gomti Nager",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Susanjeevani Hospital Maternity and Eye Care Centre",
+    "lat": 26.8807738,
+    "lon": 80.9477935,
+    "address": "B-1/7, Mahanagar Extension(Opposite Sahara India Centre), Kapoorthala",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Gupta Hospital - Lucknow",
+    "lat": 26.7922704,
+    "lon": 80.8899697,
+    "address": "Vijai Nagar , Kanpur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Green Cross Medical center",
+    "lat": 26.8796945,
+    "lon": 80.9316971,
+    "address": "B-167, A, Near Daliganj Crossing, Nirala Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Udyaan Healthcare",
+    "lat": 26.7908918,
+    "lon": 80.9268576,
+    "address": "730-Udyan-1, Eldeco, Opp. AWHO, Near Bangla Bazar",
+    "phone": "",
+    "website": "https://www.udyaanhealthcare.com/",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Krishna Life Line Hospital",
+    "lat": 26.7821153,
+    "lon": 80.9421828,
+    "address": "Telibagh, Main Market",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Handa Hospital, Lucknow",
+    "lat": 26.8398841,
+    "lon": 80.9426891,
+    "address": "4-A, Fawnbrake Avenue, Near Yogana Bhawan,Sarojini Naidu Marg",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Kamakhaya Hospital",
+    "lat": 26.8704348,
+    "lon": 80.9033039,
+    "address": "439/26 ,Sarai Mali Khan Crossing,Hardoi Road Chowk",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Divya Deep Maternity and Heart Centre",
+    "lat": 26.8819032,
+    "lon": 80.9962414,
+    "address": "D-2010, Indira Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Manjula Hospital And Trauma Centre",
+    "lat": 26.8713828,
+    "lon": 80.9760343,
+    "address": "# 1, Maruti Puram, Faizabad Road, Opposite Lekhraj Khanzana, Indira Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Mother And Child Care Centre, Lucknow",
+    "lat": 26.873197,
+    "lon": 80.8894768,
+    "address": "Near Kalyangiri Temple,Hardoi Road Thakurguni",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "K.K Hospital",
+    "lat": 26.8644818,
+    "lon": 80.9233041,
+    "address": "87/88, Nabiullaha Road, River Bank Colony",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Lucknow Hospital",
+    "lat": 26.7954518,
+    "lon": 80.8906576,
+    "address": "Kanpur Road Behind Krishna Nagar Police Station",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Heramba Clinic",
+    "lat": 26.8488768,
+    "lon": 80.8793008,
+    "address": "510-173-A, New Hydrabad",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Rajdhani Hospital, Lucknow",
+    "lat": 26.7736708,
+    "lon": 80.9431384,
+    "address": "9A, Amrapali, Near Railway Line, Raibareilly Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "O P Chaudhary Hospital and Research Centre",
+    "lat": 26.7647348,
+    "lon": 80.9472428,
+    "address": "Chaudhary Vihar , Raebareli Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Aastha Hospital For Elderly",
+    "lat": 26.8821992,
+    "lon": 80.9505057,
+    "address": "B - 52, J - Park Mahanagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Rajdhani Hospital and Maternity Centre",
+    "lat": 26.874404,
+    "lon": 80.9169191,
+    "address": "Near Pakka Pul (E), Khadra, Sitapur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Lal Hospital and Research Centre",
+    "lat": 26.7965639,
+    "lon": 80.8925807,
+    "address": "Krishna Nagar, Kanpur Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Deepak Life Sciences Hospital and Trauma Center",
+    "lat": 26.9247615,
+    "lon": 80.9360325,
+    "address": "Sitapur Road, Shervani Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "National Hospital, Lucknow",
+    "lat": 26.8499426,
+    "lon": 80.8864076,
+    "address": "64, 65/1 Hig Lda Tikait Rai Talab , Mohaan Road , Rajajipuram",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sanjivini Lung Centre",
+    "lat": 26.8674679,
+    "lon": 81.0253572,
+    "address": "2/142, Vinay Khand ( In Fron Of St. Joseph Hospital), Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr Madhu Gupta Nursing Home",
+    "lat": 26.8705753,
+    "lon": 80.9472562,
+    "address": "169, Faizabad Road",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Nazar Eye Care Clinic",
+    "lat": 26.8849355,
+    "lon": 80.9971477,
+    "address": "12/665,Opposite Jama Masjid, Near Munshi Puliya, Indira Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Autar Hospital",
+    "lat": 26.842774,
+    "lon": 80.8945911,
+    "address": "Adjacent Petrol Pump, Talkatora Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Chirayu Matenity and Surgical Clinic",
+    "lat": 26.8387091,
+    "lon": 80.8879969,
+    "address": "C-1573, Rajajipuram Lucknow, Phillips Workshop Near Greenfield School",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Lucknow Eye Hospital",
+    "lat": 26.8379372,
+    "lon": 80.9277794,
+    "address": "82/40, Lalkuwan, Guru Govind Singh Marg",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sunflower Medical and Gynae Centre",
+    "lat": 26.8794264,
+    "lon": 80.9422727,
+    "address": "2-B/6, Chandganj Garden Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Forrd Hospital / Nova Hospital Ltd.",
+    "lat": 26.853093,
+    "lon": 80.9980117,
+    "address": "N H -2, ,Gomti Nagar, Vikas Khad-1, Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Aparajita Hospital",
+    "lat": 26.9113901,
+    "lon": 80.9504414,
+    "address": "B-1/5, Sector -G, OppositeBhavana Complex, Janki Puram",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Savitri Devi Hospital",
+    "lat": 26.8890167,
+    "lon": 81.0562009,
+    "address": "Goyal Enclave -1, Infront Of Bbd, Chinhat",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sahar Hospital",
+    "lat": 26.861037,
+    "lon": 80.9214449,
+    "address": "6, Nabiullah Road, River Bank Colony,Near Playway School City Station",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Eras Lucknow Medical College And Hospital - Lucknow",
+    "lat": 26.8784473,
+    "lon": 80.8726466,
+    "address": "Sarfrazganj, Hardoi Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Asha Hospital",
+    "lat": 26.767523,
+    "lon": 80.9444185,
+    "address": "Utaraithia Pgi Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Balaji Hospital, Namakkal",
+    "lat": 26.8458773,
+    "lon": 80.9871507,
+    "address": "NH-2, Vipulkhand-4, Gomti Nagar",
+    "phone": "",
+    "website": "https://eyeqindia.com/",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Goel Hospital, Lucknow",
+    "lat": 26.8697774,
+    "lon": 80.9723262,
+    "address": "Goel Plaza,Opp Sahara Shopping Complex,Faizabad Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Brahmaesh Orthopaedic And Taruma Centre",
+    "lat": 26.8488382,
+    "lon": 80.9460801,
+    "address": "Kala Bhwan, 6 Newul Kishore Road",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "T.B. HOSPITAL THAKURGANJ",
+    "lat": 26.8710305,
+    "lon": 80.8963694,
+    "address": "HARDOI ROAD, LUCKNOW, THAKURGANJ, T.B. HOSPITAL,THAKURGANJ",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Goverment Hospital",
+    "lat": 26.813663,
+    "lon": 80.9036596,
+    "address": "Beside Post & Telegraph office (BSNL), Lucknow, Chander Nagar, Urban community health Centre and maternity home",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Lokbandhu Sri Rajnarain Combined Hospital",
+    "lat": 26.7934993,
+    "lon": 80.9011249,
+    "address": "Near Bargawa, Ashiyana, Kanpur Road, LDA Colony,",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "RANI LAXMI BAI COMBINED HOSPITAL",
+    "lat": 26.8313411,
+    "lon": 80.8917412,
+    "address": "TALKATORA, Lucknow, BLOCK A, RAJAJI PURAM, R L B HOSPITAL",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Bhau Rao Devras Hospital",
+    "lat": 26.8753323,
+    "lon": 80.9536104,
+    "address": "Mandir Marg, Lucknow, Mahanagar, Bhau Rao Devras Combined Hospital",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "JHALKARI BAI MAHILA HOSPITALS",
+    "lat": 26.8460131,
+    "lon": 80.9452862,
+    "address": "Major, Infront of Statue of Mahatma Gandhi Hazratganj lucknow, Hazratganj Lucknow, Veerangana Jhalkaribai Mahila Hospital,",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "32INTACT",
+    "lat": 26.9106712,
+    "lon": 80.9449159,
+    "address": "Engineering College Chauraha",
+    "phone": "",
+    "website": "https://www.32intacthealthcare.com",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Base Hospital, Lucknow",
+    "lat": 26.8084243,
+    "lon": 80.9364982,
+    "address": "Lal Bahadur Shastri Marg, Neil Lines, Cantonment, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Om Hospital",
+    "lat": 26.7411604,
+    "lon": 80.8588224,
+    "address": "Kanpur - Lucknow Road, Hydil Colony, Gauri Bazar, Sarojini Nagar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Janki Eye Hospital",
+    "lat": 26.7811435,
+    "lon": 80.9322093,
+    "address": "Quila Road, Ruchi Khand 2, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Mehdi Hospital",
+    "lat": 26.854626,
+    "lon": 80.8905099,
+    "address": "Near Taxi Stand, Saadatganj, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Nadsi Hospital",
+    "lat": 26.8163759,
+    "lon": 80.8996572,
+    "address": "Mahendi Kheda, Manak Nagar, Mahendi Kheda Lko, Manak Nagar, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Kiran Hospital and Maternity Home",
+    "lat": 26.7903108,
+    "lon": 80.9100492,
+    "address": "Sector H, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "B Hope Hospital",
+    "lat": 26.8532026,
+    "lon": 80.8888975,
+    "address": "Matadeen Road, Near Kotwali, Saadatganj, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Shirdi Hospital",
+    "lat": 26.9140807,
+    "lon": 80.9588485,
+    "address": "Kursi Road, Jankipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Oxford Hospital",
+    "lat": 26.7507776,
+    "lon": 80.9503758,
+    "address": "Raibareli Road, Sanjay Gandhi Postgraduate Institute Of Medical Sciences, Vrindavan Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Saha Hospital",
+    "lat": 26.7906841,
+    "lon": 80.9001343,
+    "address": "Kanpur Road, Sector D, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Autar Hospital",
+    "lat": 26.8455789,
+    "lon": 80.897317,
+    "address": "Everady Chauraha, Talkatora Road, Tanki, Bulaki Adda, Talkatora, Aishbagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Globe City Hospital",
+    "lat": 26.848008,
+    "lon": 80.8900013,
+    "address": "Lda Colony, Rajajipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Nayab Hospital",
+    "lat": 26.8401445,
+    "lon": 80.9285055,
+    "address": "Ram Gopal Vidyant Road, Lalkuan, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Eye Hospital",
+    "lat": 26.8398712,
+    "lon": 80.8885437,
+    "address": "C-1637, Block C, Rajajipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sethi Hospital",
+    "lat": 26.8466405,
+    "lon": 80.8852291,
+    "address": "Patthar Katta Masjid Road, New Haiderganj, Rajajipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Brhmashree Eye Hospital",
+    "lat": 26.780847,
+    "lon": 80.902821,
+    "address": "Sector D1, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Tulip Eye Hospital",
+    "lat": 26.7980082,
+    "lon": 80.8989469,
+    "address": "Near Phoenix Mall, Kanpur Road, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Greens Medical Centre",
+    "lat": 26.796716,
+    "lon": 80.8976756,
+    "address": "Kanpur - Lucknow Road, Sector B, Bargawan, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Northern Railway Divisional Hospital, Lucknow",
+    "lat": 26.821399,
+    "lon": 80.9241858,
+    "address": "Cantonment, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Mother Care Children Hospital",
+    "lat": 26.7489984,
+    "lon": 80.9494975,
+    "address": "Raibareli Road, Above Suvidha Diagnostics, Haibat Mau Mawaiya, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Brahmashree Netra Chikitsalaya",
+    "lat": 26.7793175,
+    "lon": 80.9046607,
+    "address": "Brahmashree Plaza, Parag Dairy Group, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Singh Hospital",
+    "lat": 26.7659805,
+    "lon": 80.9712574,
+    "address": "Sector 10, Vrindavan Colony, Baraulikhalilabad",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Rama Hospital",
+    "lat": 26.7212102,
+    "lon": 80.9690533,
+    "address": "Harikansh Garhi",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Cantonment Board Hospital",
+    "lat": 26.8257088,
+    "lon": 80.9444723,
+    "address": "Nehru Road, Sadar Bazaar, Cantonment, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Holy Family Hospital",
+    "lat": 26.8565387,
+    "lon": 80.9011295,
+    "address": "Alamnagar Mohan Road, Shahganj, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Medwell Hospital",
+    "lat": 26.84184,
+    "lon": 80.9369666,
+    "address": "Burlington Crossing, 37, Cantonment Road, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "St. Mary's Hospital",
+    "lat": 26.8473332,
+    "lon": 80.8981588,
+    "address": "5-Laxmanganj, Tikaitganj, Near Bulaki Adda, Talkatora Road, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ram Prakash Gupta Mother And Child State Referral Hospital",
+    "lat": 26.8083739,
+    "lon": 81.0088859,
+    "address": "Amar Shaheed Path, Gomti Nagar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ram Swaroop Hospital",
+    "lat": 26.8444993,
+    "lon": 80.9185079,
+    "address": "Subhash Marg, Birhana, Rajendra Nagar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Welcome Hospital & Trauma Centre",
+    "lat": 26.8845556,
+    "lon": 80.9308593,
+    "address": "Near Iim Tiraha,Inderpuri Colony,Sitapur Road, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Career Institute Of Medical Sciences and Hospital",
+    "lat": 26.918186,
+    "lon": 80.885981,
+    "address": "Sitapur - Hardoi Bypass Road, Ghailla, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ali Hospital",
+    "lat": 26.8166802,
+    "lon": 80.9061501,
+    "address": "Sardari Khera, Sector J, Aliganj, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sun Hospital",
+    "lat": 26.835048,
+    "lon": 80.824775,
+    "address": "Narona",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr. Sahani Hospital",
+    "lat": 26.8217475,
+    "lon": 80.9120612,
+    "address": "Alambagh Marg, Adarsh Nagar, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Zenith Hospital",
+    "lat": 26.8668996,
+    "lon": 80.9288802,
+    "address": "Hashmi House, Nadwa College Road, Mukarimnagar, Hasanganj, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "ESIC Hospital",
+    "lat": 26.7858387,
+    "lon": 80.8855539,
+    "address": "Overhead Water Tank, Vijay Nagar Colony, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Rajpoot Hospital",
+    "lat": 26.8030319,
+    "lon": 80.9128033,
+    "address": "Sanjay Gandhi Marg, Pakri Ka Pul, Ramprasad Bismil Nagar, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "CGHS Wellness Centre-3",
+    "lat": 26.7907714,
+    "lon": 80.9044492,
+    "address": "Prem Plaza, Sector G, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Fehmina Hospital and Blood Bank",
+    "lat": 26.8548711,
+    "lon": 80.9047437,
+    "address": "Victoria Ganj, Near Sunni Inter College, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Moon Hospital",
+    "lat": 26.847925,
+    "lon": 80.866146,
+    "address": "Alamnagar Mohan Road, Ashok Vihar, Alamnagar, Rajajipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Silverline Hospital",
+    "lat": 26.7977709,
+    "lon": 80.8869151,
+    "address": "Gopal Nagar, Krishna Nagar, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sai Hospital",
+    "lat": 26.8454545,
+    "lon": 80.8746359,
+    "address": "Rajajipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Shatabdi Hospital",
+    "lat": 26.8667223,
+    "lon": 80.9180576,
+    "address": "Shah Mina Road, King George'S Medical University, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Chandra Hospital",
+    "lat": 26.809509,
+    "lon": 80.8993645,
+    "address": "Kanpur Road, Alambagh, Near Shringar Nagar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Noor Hospital",
+    "lat": 26.8557166,
+    "lon": 80.9214015,
+    "address": "Balrampur Hospital, Motilal Nehru Marg, Golaganj, Maulviganj, Wazirganj, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Health City",
+    "lat": 26.8566599,
+    "lon": 80.9934592,
+    "address": "Health City Hospital Road, Vijay Khand 2, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Bajrang Hospital",
+    "lat": 26.7374437,
+    "lon": 80.8595461,
+    "address": "Gauri, Kanpur - Lucknow Road, Bijnor Road, Sarojini Nagar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "A M S Hospital, Lucknow",
+    "lat": 26.8623674,
+    "lon": 80.9097648,
+    "address": "Victoria Street, Jauhari Mohalla, Raja Bazar Chowk, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Buddheshwar Hospital",
+    "lat": 26.8398049,
+    "lon": 80.8500146,
+    "address": "Mohan Road, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Field Hospital",
+    "lat": 26.8019891,
+    "lon": 80.9439518,
+    "address": "Padmini Line, Near Fish Pond, Neil Lines, Cantonment, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Suraj Multispeciality Hospital",
+    "lat": 26.8183398,
+    "lon": 80.9478626,
+    "address": "Rae Bareily Road, Bangla Bazar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Charak Hospital",
+    "lat": 26.872571,
+    "lon": 80.871309,
+    "address": "Hardoi Road, Near Safed Masjid, Dubagga, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Hitech Hospital & Trauma Centre",
+    "lat": 26.8524846,
+    "lon": 80.8580979,
+    "address": "Ring Road Masjid, Lala Bagh, Near Railway Crossing, Dubagga, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "New Govind Hospital & Trauma Centre",
+    "lat": 26.7780283,
+    "lon": 80.9306196,
+    "address": "Rajni Khand Road, Ratan Khand, Rajni Khand, Sharda Nagar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Medanta Lucknow Hospital",
+    "lat": 26.7776953,
+    "lon": 80.9856814,
+    "address": "Amar Shaheed Path, Golf City, Sector A, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Unique Hospital and Trauma Centre",
+    "lat": 26.8714561,
+    "lon": 80.881432,
+    "address": "Campbell Road, Lakshman Vihar Colony, Karim Ganj, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Saina Charitable Hospital",
+    "lat": 26.7913344,
+    "lon": 80.8897137,
+    "address": "Station Road, Cipet College, Gindan Khera, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Eye Q Super Speciality Eye Hospital",
+    "lat": 26.7935391,
+    "lon": 80.888399,
+    "address": "Manokanika Road, Vijay Nagar Colony, Krishna Nagar, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "U.P. Hospital",
+    "lat": 26.872799,
+    "lon": 80.8733019,
+    "address": "Sarfarazganj, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Agarwal Clinic",
+    "lat": 26.835095,
+    "lon": 80.8464471,
+    "address": "Pink City, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Vinayak Medicare Hospital",
+    "lat": 26.732054,
+    "lon": 80.902046,
+    "address": "Bijnor",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "City Hospital",
+    "lat": 26.8167521,
+    "lon": 80.9049302,
+    "address": "Sardari Khera, Railway Colony, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Kalyan Sewa Hospital Eye Centre",
+    "lat": 26.8222844,
+    "lon": 80.8731967,
+    "address": "Sundarkhera, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Radha Hospital",
+    "lat": 26.8376948,
+    "lon": 80.8820987,
+    "address": "Block C, Rajajipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Scope Hospital",
+    "lat": 26.76562,
+    "lon": 80.9638961,
+    "address": "Vrindavan Yojna, Raebareli Road, Shahid Path, Telibagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Plus Hospital",
+    "lat": 26.8619784,
+    "lon": 80.9073273,
+    "address": "Victoria Street Chowk, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Mariyam Hospital",
+    "lat": 26.8472761,
+    "lon": 80.9460149,
+    "address": "Ashok Marg, Block E, Narhi, Hazratganj, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Crop Hospital",
+    "lat": 26.7834712,
+    "lon": 80.8932889,
+    "address": "Hind Nagar, Sector C1, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Motherhood Hospital",
+    "lat": 26.7904878,
+    "lon": 80.9544692,
+    "address": "Rajeev Nagar, Ghosiyana, Telibagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "India Hospital",
+    "lat": 26.8434488,
+    "lon": 80.8600929,
+    "address": "Alamnagar Mohan Road, Budheshwar, Alamnagar, Rajajipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Balaji Hospital & Eye Centre",
+    "lat": 26.7954249,
+    "lon": 80.8933345,
+    "address": "Bargawan, L.D.A Turn (Community), Kanpur Road, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Rahat Hospital & Trauma Care",
+    "lat": 26.8641485,
+    "lon": 80.9114721,
+    "address": "Subash Chandra Bose Complex, Tulsidas Marg, Raja Bazar Chowk, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Anand Hospital",
+    "lat": 26.910629,
+    "lon": 80.9365687,
+    "address": "Indalganj, Sitapur Road, Bharat Nagar, Mohibullapur, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "General Hospital",
+    "lat": 26.7448114,
+    "lon": 80.9430851,
+    "address": "Sgpgims, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Neelkanth Hospital",
+    "lat": 26.7853909,
+    "lon": 80.8902143,
+    "address": "Kanpur Road, Near Shivalik Girls Inter College, Hind Nagar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Madhavbaug Clinic",
+    "lat": 26.8020406,
+    "lon": 80.8967853,
+    "address": "Sneh Nagar, Vip Road, Near Gramin Bank Of Aryavart, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "CMC Medical Centre",
+    "lat": 26.7928072,
+    "lon": 80.8891023,
+    "address": "Vijay Nagar Colony, Krishna Nagar, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Rajaram Hospital",
+    "lat": 26.8003634,
+    "lon": 80.8972183,
+    "address": "Kanpur Road, Sector - B, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Balaganj Hospital & Maternity Centre",
+    "lat": 26.8692909,
+    "lon": 80.8802997,
+    "address": "Nishad Raj Marg, Near Ambedkar Park, Balaganj, Thakurganj, Baraura Hussain Bari, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Hope Hospital",
+    "lat": 26.8340056,
+    "lon": 80.9296976,
+    "address": "Ap Sen Marg, Cash And Pay Colony, Charbagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Indira Gandhi Hospital & Research Centre",
+    "lat": 26.745413,
+    "lon": 80.9056147,
+    "address": "Bijnor Bazar, Bijnor",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Galaxy Hospital",
+    "lat": 26.7979537,
+    "lon": 81.0109215,
+    "address": "Sultanpur Road, Arjunganj, Ahmamau",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Vardaan Children Hospital",
+    "lat": 26.8095842,
+    "lon": 80.8994006,
+    "address": "Kanpur Road, Alambagh, Near Alambagh Crossing, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Indus Hospital & Trauma Centre",
+    "lat": 26.8448193,
+    "lon": 80.8521757,
+    "address": "Near A B Lawn, Dubagga-Kanpur Ring Road, Budheshwar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Janki Hospital",
+    "lat": 26.774066,
+    "lon": 80.891097,
+    "address": "Behsa, Amausi, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Jaccha Baccha Hospital",
+    "lat": 26.8469313,
+    "lon": 80.9046463,
+    "address": "Pili Colony, Old Labour Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Chandra Hospital, Rajajipuram",
+    "lat": 26.8323498,
+    "lon": 80.8782306,
+    "address": "Para Road, Ram Vihar Colony, Devpur, Rajajipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Shine Hospital",
+    "lat": 26.8451846,
+    "lon": 80.897102,
+    "address": "Abu Market, Near Hind Cinema, Bulaki Adda, Talkatora Road, Moti Jheel Colony, Aishbagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Singh Hospital, Lucknow",
+    "lat": 26.794491,
+    "lon": 80.9238088,
+    "address": "Bangala Bazar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Asra Hospital",
+    "lat": 26.908268,
+    "lon": 80.9587444,
+    "address": "Kursi Road, Tedhi Pulia Ring Road, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr.Manju Pankaj Tripathi Diagnostics and Multi Speciality Hospital",
+    "lat": 26.7980243,
+    "lon": 80.8858923,
+    "address": "Indralok Market, Indralok Colony, Krishna Nagar, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Rajaji Puram Hospital and Maternity Research Centre",
+    "lat": 26.8382781,
+    "lon": 80.876143,
+    "address": "Sabji Mandi, Block E, Rajajipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Shaurya Hospital",
+    "lat": 26.7891714,
+    "lon": 80.9100076,
+    "address": "Vandana Plaza, Power House Road, Sector K, Ashiyana, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Medshine Hospital",
+    "lat": 26.8053968,
+    "lon": 80.9108482,
+    "address": "Near Badi Masjid, Azad Nagar, Madhuban Nagar, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Arogya Hospital",
+    "lat": 26.7769975,
+    "lon": 80.9098691,
+    "address": "Kanpur - Lucknow Road, Near Vishwanath Academy, Ashiyana Colony, Sector M1, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Deo's Medical and Surgical",
+    "lat": 26.8041859,
+    "lon": 80.8923008,
+    "address": "Singar Nagar, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Relief Hospital",
+    "lat": 26.8890258,
+    "lon": 80.9339719,
+    "address": "Sitapur Road, Yogi Nagar, Ahibaranpur, Triveni Nagar, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Roy's Hospital Centre",
+    "lat": 26.7889169,
+    "lon": 80.9013158,
+    "address": "Near Spring Dale College, L.D.A Colony, Kanpur Road, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Avadh Hospital, Alambagh",
+    "lat": 26.8090329,
+    "lon": 80.8970151,
+    "address": "Ram Nagar, Alambagh, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "SKD Hospital",
+    "lat": 26.797846,
+    "lon": 80.9000673,
+    "address": "Opp. Phoenix Mall, Sector B Road, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "United Hospital",
+    "lat": 26.8745265,
+    "lon": 80.8992596,
+    "address": "Barabagh Colony, Zahra Colony, Husainabad, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Khan Hospital",
+    "lat": 26.8504658,
+    "lon": 80.8798797,
+    "address": "Near New Taxi Stand, Rajajipuram, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sana Hospital & Research Centre",
+    "lat": 26.8498931,
+    "lon": 80.8861973,
+    "address": "Tikait Rai Talaab, Mohan Road, Lda Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "ECHS Polyclinic",
+    "lat": 26.8192895,
+    "lon": 80.9409858,
+    "address": "Neil Lines, Cantonment, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "SGPGI, Lucknow",
+    "lat": 26.7464155,
+    "lon": 80.9360624,
+    "address": "Haibat Mau Mawaiya, Vrindavan Colony, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Vatsala Hospital",
+    "lat": 26.8533879,
+    "lon": 80.9025334,
+    "address": "Tulsidas Marg, Khala Bazar, Turiya Ganj, Asharfabad, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Surgical Nursing Home",
+    "lat": 26.7869465,
+    "lon": 80.8995506,
+    "address": "Kanpur Road, Ashiyana, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Varsha Hospital",
+    "lat": 26.8893661,
+    "lon": 80.9921386,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "CGHS Hospital",
+    "lat": 26.8629327,
+    "lon": 80.9954584,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Indu Medical Center",
+    "lat": 26.8989354,
+    "lon": 80.9448174,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Indu Hospital Aliganj",
+    "lat": 26.9010096,
+    "lon": 80.9417117,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Divyavani Clinic",
+    "lat": 26.8989145,
+    "lon": 80.9477741,
+    "address": "B-1/45,Sector J Aliganj (Opp. R.B.I Colony), Aliganj,Uttar Pradesh, India",
+    "phone": "",
+    "website": "https://www.drhimanshukrishna.com/",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Unnamed healthcare facility",
+    "lat": 26.8748633,
+    "lon": 80.9402724,
+    "address": "Nirala Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Unnamed healthcare facility",
+    "lat": 26.8825366,
+    "lon": 80.9564218,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Highway Hospital & Trauma Centre",
+    "lat": 26.9050701,
+    "lon": 80.9386332,
+    "address": "Snehi Nagar, 373, Sitapur Rd, Tarikhana,Uttar Pradesh, India",
+    "phone": "",
+    "website": "https://www.highwayhospitalandtraumacentre.in/",
+    "type": "hospital",
+    "emergency": true
+  },
+  {
+    "name": "Ganga Laxmi IVF",
+    "lat": 26.8476516,
+    "lon": 81.0004895,
+    "address": "2/301 , Viram Khand, Gomti Nagar,UttarPradesh, India",
+    "phone": "",
+    "website": "https://www.gangalaxmiivf.com/",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "RK Medical Centre",
+    "lat": 26.8855924,
+    "lon": 80.9862047,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Kalindi Arthritis Clinic",
+    "lat": 26.8993265,
+    "lon": 80.959433,
+    "address": "Nirvan cottage, behind RLB, Sector 3,Vikas Nagar",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "rishi hospital",
+    "lat": 26.8665293,
+    "lon": 81.0220699,
+    "address": "Chinhat Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Homeopathy",
+    "lat": 26.7815349,
+    "lon": 80.989722,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Galaxy Hospital",
+    "lat": 26.7979262,
+    "lon": 81.0109279,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sadbhavna Clinic",
+    "lat": 26.8854208,
+    "lon": 81.0013022,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Cair family clinic",
+    "lat": 26.8741776,
+    "lon": 81.0325034,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Shakuntala eyeclini",
+    "lat": 26.8722871,
+    "lon": 81.0297015,
+    "address": "Chinhat Market Road",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Apollo Medics Super Speciality hospital",
+    "lat": 26.7981769,
+    "lon": 80.9015504,
+    "address": "Kanpur - Lucknow Rd, Sector B, Bargawan, LDA Colony, Lucknow, Uttar Pradesh 226012",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr. Santosh Singh",
+    "lat": 26.8715624,
+    "lon": 80.9985595,
+    "address": "Surya Orthopaedic Hospital and Trauma Center, Opposite K.D.Singh Babu Stadium",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "SITE",
+    "lat": 26.7571278,
+    "lon": 80.9607484,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr Prasoon Shamshery",
+    "lat": 26.8767749,
+    "lon": 80.9422234,
+    "address": "A -9, Officers Colony, Nirala Nagar, Lucknow, Uttar Pradesh",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "SM Hospital",
+    "lat": 26.9335057,
+    "lon": 80.9128296,
+    "address": "IIM Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr Kanchan Srivastava Dermatologist",
+    "lat": 26.8910856,
+    "lon": 80.9469963,
+    "address": "Purania Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "The Doctors Corner",
+    "lat": 26.8926942,
+    "lon": 80.9460553,
+    "address": "sector H",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Dr Sandeep Dubey",
+    "lat": 26.885208,
+    "lon": 80.9513446,
+    "address": "Nazarbagh, Cant Road",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Nirvan Hospital",
+    "lat": 26.8988093,
+    "lon": 80.9675295,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ashirwad Health Care",
+    "lat": 26.8846698,
+    "lon": 80.991279,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Kejriwal Clinic",
+    "lat": 26.8780436,
+    "lon": 80.9911615,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Gastro Care Clinic",
+    "lat": 26.8770396,
+    "lon": 80.9912129,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Shristi Hospital and Neoborn Care Centre",
+    "lat": 26.8825041,
+    "lon": 80.993757,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Amar Hospital",
+    "lat": 26.8920082,
+    "lon": 80.9747252,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Wellsun medicity",
+    "lat": 26.7717095,
+    "lon": 80.9652655,
+    "address": "Shaheed Path",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Titan Medics Hospital",
+    "lat": 26.9307933,
+    "lon": 80.9621147,
+    "address": "Nahar Road",
+    "phone": "",
+    "website": "https://www.draransariortho.com/",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sab Rang Clinic",
+    "lat": 26.8722864,
+    "lon": 80.8990064,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Noor Mission Hospital",
+    "lat": 26.8632244,
+    "lon": 80.8795637,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "St Joseph's Hospital, Lucknow",
+    "lat": 26.8538253,
+    "lon": 80.9923073,
+    "address": "Gomti Nagar, Vishal Khand. 5, Near Gomti Nagar Police Station",
+    "phone": "",
+    "website": "stjosephslucknow.org",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Satya Hospital and research institute",
+    "lat": 26.86381,
+    "lon": 80.983577,
+    "address": "Nh-3, Vishwas Khand -3, Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sahara Hospital",
+    "lat": 26.8497583,
+    "lon": 81.0231148,
+    "address": "Virajkhandgomtinagar",
+    "phone": "",
+    "website": "https://www.saharahospitals.com/",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ram Manohar Lohia Combined Hospital",
+    "lat": 26.8697891,
+    "lon": 81.0017,
+    "address": "Gomti Nagar",
+    "phone": "",
+    "website": "rmlchlko.com",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Divine Heart Hospital and Research Centre",
+    "lat": 26.8589359,
+    "lon": 81.0234476,
+    "address": "Viraj Khand road, Institutional Area, Gomti Nagar",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Fatima General Hospital",
+    "lat": 26.8714916,
+    "lon": 80.9521367,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Icon Hospital, Lucknow",
+    "lat": 26.9139109,
+    "lon": 80.9505162,
+    "address": "Nh-1 Sector F , Sahara State Road, Jankipuram",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "King George's Medical University",
+    "lat": 26.8670308,
+    "lon": 80.9159432,
+    "address": "Shah Mina Road",
+    "phone": "+91 522 225 7452",
+    "website": "https://www.kgmu.org/",
+    "type": "hospital",
+    "emergency": true
+  },
+  {
+    "name": "Balrampur Hospital,Lucknow ( District Hospital )",
+    "lat": 26.8572923,
+    "lon": 80.9259393,
+    "address": "lucknow, kaisher bagh lucknow, balrampur hospital, lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Awanti Bai Mahila Hospitals",
+    "lat": 26.8568308,
+    "lon": 80.9250269,
+    "address": "Opp. Balrampur Hospital, Lucknow., Christian College Golaganj, Lucknow, Golaganj, Lucknow, DWH VAB Lko",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Krishna Medical Center",
+    "lat": 26.8570056,
+    "lon": 80.9385741,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": true
+  },
+  {
+    "name": "Unnamed healthcare facility",
+    "lat": 26.8501108,
+    "lon": 80.9009523,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Unnamed healthcare facility",
+    "lat": 26.87747,
+    "lon": 80.8716991,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "St. Mary Polyclinic",
+    "lat": 26.9238822,
+    "lon": 80.9684245,
+    "address": "Guramba, P.O. Kursi Road,Gaurabagh",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Sanjay Gandhi Postgraduate Institute of Medical Sciences & Hospital",
+    "lat": 26.7490794,
+    "lon": 80.9374606,
+    "address": "Rae Bareli Road, Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Sushma Hospital",
+    "lat": 26.8735898,
+    "lon": 81.0026797,
+    "address": "Sector 8, Cp-102, Indra Nagar Faizabad Road",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Vivekananda Polyclinic and Institute Of Medical Sciences",
+    "lat": 26.8751248,
+    "lon": 80.9435713,
+    "address": "Vivekananda Puram,Near It College Fly Over",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": true
+  },
+  {
+    "name": "Aarogyam Narayana",
+    "lat": 26.8048836,
+    "lon": 81.0098808,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "CHC Indira Nagar",
+    "lat": 26.879369,
+    "lon": 80.9865382,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Health and Family Welfare Training Centre",
+    "lat": 26.879915,
+    "lon": 80.9860452,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "New Sahara Polly Clinic",
+    "lat": 26.8403544,
+    "lon": 80.8501572,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Medanta hospital",
+    "lat": 26.7772831,
+    "lon": 80.9856534,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Unani Hospital",
+    "lat": 26.7696175,
+    "lon": 80.9183167,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Unnamed healthcare facility",
+    "lat": 26.769135,
+    "lon": 80.9122907,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "clinic",
+    "emergency": false
+  },
+  {
+    "name": "Avicenna Hospital",
+    "lat": 26.8831579,
+    "lon": 80.9673368,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Regency Health Hospital",
+    "lat": 26.8985049,
+    "lon": 80.9678538,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Shekhar Hospital",
+    "lat": 26.8764994,
+    "lon": 80.9856301,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Ram Manohar Lohia Combined Hospital - Admin Block",
+    "lat": 26.8706492,
+    "lon": 81.0049412,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "H.A.L. Hospital",
+    "lat": 26.8680617,
+    "lon": 80.9879503,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  },
+  {
+    "name": "Talwar Skin centre",
+    "lat": 26.8764299,
+    "lon": 80.9880601,
+    "address": "Lucknow",
+    "phone": "",
+    "website": "",
+    "type": "hospital",
+    "emergency": false
+  }
+]
